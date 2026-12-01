@@ -338,6 +338,19 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .h3-callcard { max-width: 400px; padding: 18px 20px; gap: 12px 14px; }
 .h3-callcard__ico { width: 46px; height: 46px; }
 .h3-callcard .btn { min-height: 46px; padding: 10px 18px; }
+
+/* Banner: SEO headline + badge, family note on photo */
+.h3-badge { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px; padding: 8px 16px 8px 8px; border-radius: 999px; background: rgba(255, 255, 255, .75); box-shadow: 0 0 0 1px var(--cream-2); font-size: 14.5px; font-weight: 600; color: var(--ink); backdrop-filter: blur(6px); }
+.h3-badge .icon { width: 26px; height: 26px; padding: 5px; border-radius: 50%; background: var(--sky-200); color: var(--ink); stroke-width: 2.6; }
+.h3-hero__title { font-size: clamp(2.4rem, 1.4rem + 3vw, 4.4rem); line-height: 1.05; margin-top: 0; }
+.h3-hero__doodle { right: auto; left: -9%; top: -7%; width: 24%; }
+.h3-note--family { left: auto; right: -5%; bottom: auto; top: 9%; transform: rotate(4deg); animation-delay: -3.5s; }
+.h3-note--family strong { font-size: 2.6rem; color: var(--sky-deep); }
+@media (max-width: 640px) { .h3-note--family { right: 0; } .h3-hero__doodle { left: -2%; } }
+
+/* Steps fixes: numbers above the thread, heart visible */
+.h3-step.is-lit { transform: none; }
+.h3-steps__traveller svg { max-width: none; }
 </style>
 </head>
 <body class="home wp-singular page-template-default page page-id-12 wp-embed-responsive wp-theme-incharge-services ics-site">
@@ -407,8 +420,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	</div>
 	<div class="container h3-hero__inner">
 		<div class="h3-hero__copy">
-			<p class="h3-script">Hello, and welcome.</p>
-			<h1 id="hero-title" class="h3-hero__title">Care That Feels Like <span class="h3-underline">Family.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 6, 120 4, 170 10 S 260 20, 296 8" pathLength="1"/></svg></span></h1>
+			<p class="h3-badge"><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>NDIS registered provider · Adelaide &amp; surrounds</p>
+			<h1 id="hero-title" class="h3-hero__title">NDIS Disability Support &amp; Services That Put You <span class="h3-underline">In Charge.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 6, 120 4, 170 10 S 260 20, 296 8" pathLength="1"/></svg></span></h1>
 			<p class="h3-hero__lead">Whether you're NDIS funded, self-managed, plan-managed or a private client, we build a support plan around your goals: personal care, social support, community access and everything that keeps your home running. Local Adelaide team, matched support workers, no waitlist.</p>
 			<div class="h3-hero__ctas">
 				<a class="btn btn--dark btn--lg" href="#hero-form" data-focus-form><span>Let's Have a Chat</span><svg class="icon" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg></a>
@@ -418,6 +431,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		<div class="h3-hero__art">
 			<figure class="h3-hero__photo"><img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-71-1024x922.png" alt="A smiling support worker walking beside a laughing young girl in her wheelchair" width="1024" height="922" fetchpriority="high"></figure>
 			<svg class="h3-hero__doodle" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 168 C 46 128, 6 96, 12 54 C 18 14, 72 2, 100 46 C 128 2, 182 14, 188 54 C 194 96, 154 128, 100 168" pathLength="1"/></svg>
+			<div class="h3-note h3-note--family">
+				<p>Care that feels like</p>
+				<strong>family.</strong>
+				<svg class="h3-note__heart" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg>
+			</div>
 			<div class="h3-note">
 				<p>You're not a booking here.</p>
 				<strong>You're one of us.</strong>
