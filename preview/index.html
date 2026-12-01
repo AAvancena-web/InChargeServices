@@ -266,22 +266,20 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .h3-q a { color: var(--sky-deep); text-decoration: underline; }
 @media (max-width: 1140px) { .h3-faq__inner { grid-template-columns: 1fr; } .h3-faq__side { position: static; } }
 
-/* NDIS plan call to action (above FAQ) */
-.h3-plan-cta { display: flex; align-items: center; justify-content: space-between; gap: clamp(24px, 4vw, 64px); margin-bottom: clamp(64px, 8vw, 120px); padding: clamp(36px, 4.4vw, 72px) clamp(28px, 4vw, 58px); border-radius: 24px; background: var(--navy); color: rgba(255, 255, 255, .88); }
-.h3-plan-cta__copy { max-width: 960px; }
-.h3-plan-cta__eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 6px; font-size: 12.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
-.h3-plan-cta__eyebrow::before { content: ""; width: 24px; height: 1.5px; background: currentColor; }
-.h3-plan-cta__title { margin: 0 0 22px; color: #fff; font-size: clamp(1.9rem, 1.3rem + 1.9vw, 3rem); line-height: 1.15; }
-.h3-plan-cta__copy > p:last-child { margin: 0; font-size: 16px; line-height: 1.75; }
-.h3-plan-cta__actions { display: flex; flex-wrap: wrap; gap: 14px; flex: none; }
-.h3-pill { display: inline-flex; align-items: center; justify-content: center; min-height: 66px; padding: 0 36px; border-radius: 999px; font-size: 15px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; transition: background .3s, color .3s, border-color .3s, transform .3s var(--ease); }
-.h3-pill:hover { transform: translateY(-2px); }
-.h3-pill--solid { background: var(--sky-200); color: var(--navy); border: 2px solid var(--sky-200); }
-.h3-pill--solid:hover { background: #fff; border-color: #fff; }
-.h3-pill--line { border: 2px solid rgba(255, 255, 255, .55); color: #fff; }
-.h3-pill--line:hover { background: #fff; border-color: #fff; color: var(--navy); }
-@media (max-width: 1140px) { .h3-plan-cta { flex-direction: column; align-items: flex-start; } }
-@media (max-width: 640px) { .h3-plan-cta__actions, .h3-pill { width: 100%; } }
+/* Using your NDIS plan: full width band */
+.h3-plan-band { position: relative; overflow: hidden; isolation: isolate; padding: clamp(72px, 8vw, 128px) 0; background: radial-gradient(ellipse at 85% 50%, rgba(224, 122, 104, .22), transparent 55%), radial-gradient(ellipse at 0% 0%, rgba(111, 178, 203, .25), transparent 50%), var(--navy); color: rgba(255, 255, 255, .8); }
+.h3-plan-band__heart { position: absolute; z-index: -1; right: -4%; top: 50%; width: clamp(320px, 34vw, 560px); transform: translateY(-50%) rotate(-8deg); overflow: visible; }
+.h3-plan-band__heart path { fill: none; stroke: var(--heart); stroke-width: 1.4; opacity: .45; }
+.h3-plan-band__inner { display: flex; align-items: center; justify-content: space-between; gap: clamp(28px, 5vw, 96px); width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: var(--gutter); }
+@media (min-width: 1920px) { .h3-plan-band__inner { max-width: 1880px; } }
+.h3-plan-band__copy { max-width: 900px; }
+.h3-plan-band__copy .section-title { margin-bottom: 20px; }
+.h3-plan-band__copy > p:last-child { margin: 0; font-size: clamp(1.05rem, 1rem + .25vw, 1.2rem); line-height: 1.75; }
+.h3-plan-band__script { font-family: var(--ff-script); font-size: 1.6em; line-height: 1; color: var(--heart-soft); white-space: nowrap; }
+.h3-plan-band__actions { display: flex; flex-wrap: wrap; gap: 12px; flex: none; }
+.h3-plan-band + .h3-faq { padding-top: clamp(80px, 9vw, 136px); }
+@media (max-width: 1140px) { .h3-plan-band__inner { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 640px) { .h3-plan-band__actions, .h3-plan-band__actions .btn { width: 100%; } }
 
 /* Get in touch: map under contact tiles, single column form, equal columns */
 .h3-final__inner { align-items: stretch; }
@@ -491,21 +489,24 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	</div>
 </section>
 
-<!-- FAQ ------------------------------------------------------------------ -->
-<section class="section h3-faq" aria-labelledby="faq-title">
-	<div class="container">
-		<div class="h3-plan-cta" data-reveal>
-			<div class="h3-plan-cta__copy">
-				<p class="h3-plan-cta__eyebrow">Using your NDIS plan</p>
-				<h2 class="h3-plan-cta__title">Get the help you need from the funding you already have</h2>
-				<p>Our support workers and coordinators listen first, then tailor services to your preferences, so you can live life on your own terms. Not sure what your plan covers? Ask us, it's free.</p>
-			</div>
-			<div class="h3-plan-cta__actions">
-				<a class="h3-pill h3-pill--solid" href="#contact">Contact Us</a>
-				<a class="h3-pill h3-pill--line" href="https://www.ndis.gov.au/providers/pricing-arrangements" target="_blank" rel="noopener">NDIS Pricing</a>
-			</div>
+<!-- Using your NDIS plan (full width band) ------------------------------ -->
+<section class="h3-plan-band" aria-labelledby="plan-title">
+	<svg class="h3-plan-band__heart" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 168 C 46 128, 6 96, 12 54 C 18 14, 72 2, 100 46 C 128 2, 182 14, 188 54 C 194 96, 154 128, 100 168"/></svg>
+	<div class="h3-plan-band__inner">
+		<div class="h3-plan-band__copy" data-reveal>
+			<p class="eyebrow eyebrow--light"><span class="eyebrow__mark" aria-hidden="true"></span>Using your NDIS plan</p>
+			<h2 id="plan-title" class="section-title section-title--light">Get the Help You Need From <span class="hl">the Funding You Already Have.</span></h2>
+			<p>Our support workers and coordinators listen first, then tailor services to your preferences, so you can live life on your own terms. Not sure what your plan covers? <span class="h3-plan-band__script">Ask us, it's free.</span></p>
+		</div>
+		<div class="h3-plan-band__actions" data-reveal style="--d:.12s">
+			<a class="btn btn--primary btn--lg" href="#contact"><span>Contact Us</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+			<a class="btn btn--white btn--lg" href="https://www.ndis.gov.au/providers/pricing-arrangements" target="_blank" rel="noopener"><span>NDIS Pricing</span><svg class="icon icon--external " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
 		</div>
 	</div>
+</section>
+
+<!-- FAQ ------------------------------------------------------------------ -->
+<section class="section h3-faq" aria-labelledby="faq-title">
 	<div class="container h3-faq__inner">
 		<div class="h3-faq__side">
 			<p class="h3-script">Questions</p>
