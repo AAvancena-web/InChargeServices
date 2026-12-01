@@ -822,3 +822,5 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 @media (max-width: 480px) {
 	.form-card--compact .form-grid { grid-template-columns: 1fr; }
 }
+.ics-form select:invalid { color: #8a94a2; }
+.ics-form select option { color: var(--ink); }
