@@ -46,9 +46,160 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=global-styles-inline-css */
 </style>
 
-<link rel='stylesheet' id='ics-fonts-css' href='https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&#038;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&#038;display=swap' media='all' />
+<link rel='stylesheet' id='ics-fonts-css' href='https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&#038;family=Caveat:wght@500;700&#038;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&#038;display=swap' media='all' />
 <link rel='stylesheet' id='ics-main-css' href='../incharge-services/assets/css/main.css?ver=1.3.0' media='all' />
 <meta name="generator" content="WordPress 7.3-alpha-65840" />
+<style id="home3-css">
+/* Home 3: compassion concept. Scoped to .h3 */
+.h3 { --cream: #fbf6ef; --cream-2: #f5ece0; --heart: #e07a68; --heart-soft: #f8d9cf; --ff-script: "Caveat", "Segoe Script", cursive; }
+.h3 .h3-script { margin: 0 0 6px; font-family: var(--ff-script); font-size: clamp(1.6rem, 1.3rem + 1vw, 2.3rem); line-height: 1.1; color: var(--heart); }
+.h3 .h3-center, .h3 .h3-head--center { text-align: center; }
+.h3 .h3-head { margin-bottom: clamp(40px, 5vw, 64px); }
+.h3 .h3-sub { margin: 0; font-size: clamp(1.02rem, 1rem + .25vw, 1.2rem); }
+.h3 .h3-wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: clamp(40px, 5vw, 80px); fill: #fff; pointer-events: none; }
+.h3 .h3-wave--top { top: -1px; bottom: auto; fill: #fff; }
+
+/* Banner */
+.h3-hero { position: relative; padding: clamp(48px, 6vw, 96px) 0 clamp(120px, 12vw, 180px); background: radial-gradient(ellipse at 80% 10%, var(--heart-soft), transparent 55%), radial-gradient(ellipse at 0% 100%, var(--sky-100), transparent 55%), var(--cream); overflow: hidden; isolation: isolate; }
+.h3-hero__inner { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 96px); align-items: center; }
+.h3-hero__title { font-size: clamp(2.8rem, 1.6rem + 4vw, 5.6rem); line-height: 1; letter-spacing: -.03em; margin: 8px 0 24px; }
+.h3-underline { position: relative; display: inline-block; color: var(--sky-deep); font-style: italic; }
+.h3-underline svg { position: absolute; left: 0; bottom: -.12em; width: 100%; height: .3em; overflow: visible; }
+.h3-underline path { fill: none; stroke: var(--heart); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: h3-draw 1.4s .5s var(--ease) forwards; }
+.h3-hero__lead { max-width: 560px; font-size: clamp(1.08rem, 1rem + .35vw, 1.3rem); line-height: 1.75; margin-bottom: 34px; }
+.h3-hero__ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+.h3-hero__ctas .btn .icon { color: var(--heart); animation: h3-beat 1.6s ease-in-out infinite; }
+.h3 .h3-btn-soft { box-shadow: 0 0 0 1px var(--line); }
+.h3-hero__art { position: relative; justify-self: end; width: 100%; max-width: 620px; }
+.h3-hero__photo { margin: 0; aspect-ratio: 1 / 1.05; border-radius: 48% 52% 46% 54% / 55% 50% 50% 45%; overflow: hidden; box-shadow: 0 50px 90px -40px rgba(54, 70, 91, .55); animation: h3-blob 14s ease-in-out infinite; }
+.h3-hero__photo img { width: 100%; height: 100%; object-fit: cover; }
+.h3-hero__doodle { position: absolute; right: -6%; top: -8%; width: 30%; overflow: visible; }
+.h3-hero__doodle path { fill: none; stroke: var(--heart); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: h3-draw 2s .9s var(--ease) forwards; }
+.h3-note { position: absolute; left: -6%; bottom: 8%; padding: 18px 26px 20px; border-radius: 6px; background: #fffdf8; box-shadow: 0 24px 40px -20px rgba(31, 40, 51, .4); transform: rotate(-4deg); animation: h3-float 7s ease-in-out infinite; }
+.h3-note p { margin: 0; font-size: 14px; color: var(--muted); }
+.h3-note strong { display: block; font-family: var(--ff-script); font-size: 2rem; line-height: 1; color: var(--ink); }
+.h3-note__heart { position: absolute; right: -10px; top: -12px; width: 30px; height: 28px; color: var(--heart); animation: h3-beat 1.6s ease-in-out infinite; }
+.h3-hearts { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.h3-hearts svg { position: absolute; left: var(--x); bottom: -30px; width: var(--s); height: var(--s); color: var(--heart); opacity: 0; animation: h3-rise var(--t) linear var(--dl) infinite; }
+.h3-hearts svg.is-sky { color: var(--sky); }
+.h3-scroll { position: absolute; left: 50%; bottom: clamp(56px, 6vw, 96px); transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--muted); }
+.h3-scroll i { width: 2px; height: 34px; border-radius: 2px; background: linear-gradient(var(--heart), transparent); animation: h3-drip 2s ease-in-out infinite; transform-origin: top; }
+
+@keyframes h3-draw { to { stroke-dashoffset: 0; } }
+@keyframes h3-beat { 0%, 60%, 100% { transform: scale(1); } 15% { transform: scale(1.18); } 30% { transform: scale(.96); } 45% { transform: scale(1.1); } }
+@keyframes h3-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+@keyframes h3-blob { 0%, 100% { border-radius: 48% 52% 46% 54% / 55% 50% 50% 45%; } 50% { border-radius: 54% 46% 52% 48% / 48% 55% 45% 52%; } }
+@keyframes h3-rise { 0% { transform: translateY(0) rotate(-10deg); opacity: 0; } 10% { opacity: .55; } 50% { transform: translateY(-45vh) translateX(14px) rotate(8deg); } 90% { opacity: .4; } 100% { transform: translateY(-90vh) rotate(-6deg); opacity: 0; } }
+@keyframes h3-drip { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+
+/* Belief words */
+.h3-believe { padding-block: clamp(80px, 10vw, 160px); }
+.h3-words { margin: 12px auto 0; text-align: center; font-family: var(--ff-display); font-weight: 500; font-size: clamp(1.8rem, 1.1rem + 2.6vw, 3.6rem); line-height: 1.25; letter-spacing: -.015em; color: var(--ink); }
+.h3-words .w { opacity: .14; transition: opacity .4s ease, color .4s ease; }
+.h3-words .w.is-lit { opacity: 1; }
+.h3-words .w.is-key.is-lit { color: var(--heart); font-style: italic; }
+
+/* Story */
+.h3-story { background: linear-gradient(#fff, var(--cream) 30%, var(--cream)); }
+.h3-story__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 112px); }
+.h3-story__media { position: sticky; top: calc(var(--header-h) + 40px); align-self: start; }
+.h3-story__frame { position: relative; aspect-ratio: 1 / 1.02; border-radius: 36px; overflow: hidden; background: var(--sky-100); box-shadow: 0 50px 90px -40px rgba(54, 70, 91, .5); }
+.h3-story__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.06); transition: opacity 1s var(--ease), transform 1.6s var(--ease); }
+.h3-story__frame img.is-on { opacity: 1; transform: none; }
+.h3-story__dots { display: flex; justify-content: center; gap: 10px; margin-top: 22px; }
+.h3-story__dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); transition: background .4s, width .4s var(--ease); }
+.h3-story__dots i.is-on { width: 34px; border-radius: 10px; background: var(--heart); }
+.h3-story__steps { list-style: none; }
+.h3-moment { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; opacity: .25; transition: opacity .6s var(--ease), transform .6s var(--ease); transform: translateX(16px); }
+.h3-moment:first-child { min-height: 44vh; justify-content: flex-start; padding-top: 8vh; }
+.h3-moment:last-child { min-height: 50vh; }
+.h3-moment.is-on { opacity: 1; transform: none; }
+.h3-moment__n { font-family: var(--ff-script); font-size: 1.9rem; color: var(--heart); line-height: 1; }
+.h3-moment h3 { font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.8rem); margin: 10px 0 14px; }
+.h3-moment p { font-size: clamp(1.05rem, 1rem + .25vw, 1.2rem); margin: 0; max-width: 520px; }
+
+/* Promises */
+.h3-promises { background: var(--sky-50); padding-top: clamp(120px, 12vw, 180px); }
+.h3-promises .h3-wave--top { fill: var(--cream); }
+.h3-cards { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(16px, 2vw, 28px); }
+.h3-card { position: relative; padding: 40px 28px 32px; border-radius: 8px; background: #fffdf8; box-shadow: 0 30px 50px -30px rgba(31, 40, 51, .35); transform: rotate(var(--r, 0deg)); transition: transform .5s var(--ease), box-shadow .5s; }
+.h3-card:nth-child(1) { --r: -2deg; } .h3-card:nth-child(2) { --r: 1.5deg; --d: .1s; } .h3-card:nth-child(3) { --r: -1deg; --d: .2s; } .h3-card:nth-child(4) { --r: 2deg; --d: .3s; }
+.js .h3-card[data-reveal].is-in { transform: rotate(var(--r)); }
+.h3-card:hover, .js .h3-card[data-reveal].is-in:hover { transform: rotate(0) translateY(-8px); box-shadow: 0 40px 60px -30px rgba(31, 40, 51, .45); }
+.h3-card::before { content: ""; position: absolute; top: -12px; left: 50%; width: 90px; height: 26px; transform: translateX(-50%) rotate(-3deg); background: rgba(173, 216, 230, .7); border-radius: 2px; }
+.h3-card__heart { width: 30px; height: 28px; color: var(--heart); margin-bottom: 14px; }
+.h3-card:hover .h3-card__heart { animation: h3-beat 1.2s ease-in-out infinite; }
+.h3-card h3 { font-family: var(--ff-script); font-weight: 700; font-size: 2rem; line-height: 1.05; margin-bottom: 12px; letter-spacing: 0; }
+.h3-card p { margin: 0; font-size: 15px; }
+
+/* Team polaroids */
+.h3-polaroids { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(14px, 2vw, 32px); }
+.h3-polaroid { padding: 12px 12px 18px; background: #fff; border-radius: 6px; text-align: center; box-shadow: 0 24px 44px -24px rgba(31, 40, 51, .4), 0 0 0 1px var(--line); transform: rotate(var(--r)); transition: transform .5s var(--ease); }
+.js .h3-polaroid[data-reveal].is-in { transform: rotate(var(--r)); }
+.h3-polaroid:nth-child(2) { --d: .08s; } .h3-polaroid:nth-child(3) { --d: .16s; } .h3-polaroid:nth-child(4) { --d: .24s; } .h3-polaroid:nth-child(5) { --d: .32s; }
+.h3-polaroid:hover, .js .h3-polaroid[data-reveal].is-in:hover { transform: rotate(0) scale(1.04); z-index: 2; }
+.h3-polaroid figure { margin: 0 0 14px; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 3px; background: var(--sky-100); }
+.h3-polaroid img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.h3-polaroid strong { display: block; font-family: var(--ff-script); font-size: 1.9rem; line-height: 1; color: var(--ink); }
+.h3-polaroid span { font-size: 13.5px; color: var(--muted); }
+
+/* Doors */
+.h3-doors { background: var(--cream); }
+.h3-door-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.h3-door { display: flex; flex-direction: column; padding: 36px 32px; border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px var(--cream-2); transition: transform .5s var(--ease), box-shadow .5s; }
+.h3-door:nth-child(2) { --d: .1s; } .h3-door:nth-child(3) { --d: .2s; }
+.h3-door:hover, .js .h3-door[data-reveal].is-in:hover { transform: translateY(-8px); box-shadow: 0 40px 70px -40px rgba(224, 122, 104, .55), 0 0 0 2px var(--heart-soft); }
+.h3-door__ico { display: grid; place-items: center; width: 60px; height: 60px; margin-bottom: 24px; border-radius: 50%; background: var(--heart-soft); color: var(--ink); }
+.h3-door h3 { font-size: 1.5rem; margin-bottom: 10px; }
+.h3-door p { flex: 1; }
+.h3-door__go { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); }
+.h3-door__go .icon { transition: transform .3s var(--ease); }
+.h3-door:hover .h3-door__go .icon { transform: translateX(5px); }
+
+/* Final heart + form */
+.h3-final { background: var(--ink); color: rgba(255, 255, 255, .8); overflow: hidden; }
+.h3-final .h3-script { color: var(--heart-soft); }
+.h3-bigheart { position: absolute; z-index: -1; left: 50%; top: 50%; width: min(1100px, 120vw); transform: translate(-50%, -50%); overflow: visible; }
+.h3-bigheart path { fill: none; stroke: var(--heart); stroke-width: 1.2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: var(--draw, 1); opacity: .55; }
+.h3-final.is-full .h3-bigheart path { fill: rgba(224, 122, 104, .06); transition: fill 1.2s; }
+.h3-final__inner { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 96px); align-items: center; }
+.h3-final__copy > p { font-size: clamp(1.05rem, 1rem + .25vw, 1.2rem); }
+.h3-final__list { list-style: none; display: grid; gap: 12px; margin-top: 28px; }
+.h3-final__list li { display: flex; align-items: center; gap: 12px; color: #fff; font-weight: 600; }
+.h3-final__list .icon { color: var(--heart); }
+.h3-final .form-card { box-shadow: 0 50px 100px -40px rgba(0, 0, 0, .6); }
+
+/* Responsive */
+@media (max-width: 1140px) {
+	.h3-hero__inner, .h3-final__inner { grid-template-columns: 1fr; }
+	.h3-hero__art { justify-self: center; max-width: 520px; }
+	.h3-cards { grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
+	.h3-polaroids { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 900px) {
+	.h3-story__grid { grid-template-columns: 1fr; }
+	.h3-story__media { top: calc(var(--header-h) + 8px); z-index: 2; }
+	.h3-story__frame { aspect-ratio: 16 / 10; border-radius: 24px; }
+	.h3-story__dots { display: none; }
+	.h3-moment, .h3-moment:first-child, .h3-moment:last-child { min-height: 0; padding: 48px 0; justify-content: flex-start; }
+	.h3-door-grid { grid-template-columns: 1fr; }
+	.h3-scroll { display: none; }
+}
+@media (max-width: 640px) {
+	.h3-cards { grid-template-columns: 1fr; }
+	.h3-polaroids { grid-template-columns: repeat(2, 1fr); }
+	.h3-note { left: 0; }
+	.h3-hero__ctas .btn { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.h3-hearts, .h3-scroll i { display: none; }
+	.h3 *, .h3 *::before { animation: none !important; }
+	.h3-underline path, .h3-hero__doodle path { stroke-dashoffset: 0; }
+	.h3-words .w { opacity: 1; }
+	.h3-moment { opacity: 1; transform: none; }
+	.h3-bigheart path { --draw: 0; }
+}
+</style>
 </head>
 <body class="home wp-singular page-template-default page page-id-12 wp-embed-responsive wp-theme-incharge-services ics-site">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -97,34 +248,170 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </header>
 <div class="nav-overlay" data-nav-close hidden></div>
 
-<main id="main" class="site-main">
+<main id="main" class="site-main h3">
 
-<!-- ============ HERO ============ -->
-<section class="hero" aria-labelledby="hero-title">
-	<div class="hero__media" aria-hidden="true">
-		<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-82.png" alt="" width="1600" height="900" fetchpriority="high">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+	<symbol id="h3-heart" viewBox="0 0 24 22"><path d="M12 21s-8.5-5.2-10.6-10.4C-.2 6.4 2.5 1.5 7 1.5c2.3 0 3.9 1.3 5 3 1.1-1.7 2.7-3 5-3 4.5 0 7.2 4.9 5.6 9.1C20.5 15.8 12 21 12 21z" fill="currentColor"/></symbol>
+</svg>
+
+<!-- Banner ------------------------------------------------------------- -->
+<section class="h3-hero" aria-labelledby="hero-title">
+	<div class="h3-hearts" aria-hidden="true">
+		<svg viewBox="0 0 24 22" style="--x:6%;--s:14px;--t:15s;--dl:-2s"><use href="#h3-heart"/></svg>
+		<svg viewBox="0 0 24 22" style="--x:18%;--s:10px;--t:19s;--dl:-9s" class="is-sky"><use href="#h3-heart"/></svg>
+		<svg viewBox="0 0 24 22" style="--x:31%;--s:8px;--t:17s;--dl:-5s"><use href="#h3-heart"/></svg>
+		<svg viewBox="0 0 24 22" style="--x:44%;--s:12px;--t:21s;--dl:-13s" class="is-sky"><use href="#h3-heart"/></svg>
+		<svg viewBox="0 0 24 22" style="--x:57%;--s:9px;--t:16s;--dl:-1s"><use href="#h3-heart"/></svg>
+		<svg viewBox="0 0 24 22" style="--x:70%;--s:16px;--t:23s;--dl:-11s" class="is-sky"><use href="#h3-heart"/></svg>
+		<svg viewBox="0 0 24 22" style="--x:83%;--s:10px;--t:18s;--dl:-7s"><use href="#h3-heart"/></svg>
+		<svg viewBox="0 0 24 22" style="--x:94%;--s:13px;--t:20s;--dl:-15s" class="is-sky"><use href="#h3-heart"/></svg>
 	</div>
-	<div class="hero__overlay" aria-hidden="true"></div>
-	<div class="container hero__inner">
-		<div class="hero__content">
-			<span class="eyebrow eyebrow--light"><span class="eyebrow__mark" aria-hidden="true"></span>NDIS registered provider &middot; Adelaide &amp; surrounds</span>
-			<h1 id="hero-title" class="hero__title">NDIS Disability Support &amp; Services That Put <span class="hl">You In Charge.</span></h1>
-			<p class="hero__lead">Whether you're NDIS funded, self-managed, plan-managed or a private client, we build a support plan around your goals: personal care, social support, community access and everything that keeps your home running. Local Adelaide team, matched support workers, no waitlist.</p>
-			<div class="hero__ctas">
-				<a class="btn btn--primary btn--lg" href="tel:+61871335516"><svg class="icon icon--phone " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Call 08 7133 5516</span></a>
-				<a class="btn btn--white btn--lg" href="#services"><span>Our Services</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-				<span class="ndis-chip">
-					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-26-300x201.png" alt="Registered NDIS provider" width="72" height="48">
-					<span><strong>Registered</strong>NDIS provider</span>
-				</span>
+	<div class="container h3-hero__inner">
+		<div class="h3-hero__copy">
+			<p class="h3-script">Hello, and welcome.</p>
+			<h1 id="hero-title" class="h3-hero__title">Care That Feels Like <span class="h3-underline">Family.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 16 C 60 6, 120 4, 170 10 S 260 20, 296 8" pathLength="1"/></svg></span></h1>
+			<p class="h3-hero__lead">We are a local Adelaide team who believe disability support should feel warm, unhurried and human. Behind every NDIS plan is a person, and every person deserves to be truly known.</p>
+			<div class="h3-hero__ctas">
+				<a class="btn btn--dark btn--lg" href="#hero-form" data-focus-form><span>Let's Have a Chat</span><svg class="icon" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg></a>
+				<a class="btn btn--white btn--lg h3-btn-soft" href="tel:+61871335516"><svg class="icon icon--phone " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>08 7133 5516</span></a>
 			</div>
-			<ul class="hero__ticks">
-				<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Referrals welcome</li>
-				<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Screened &amp; qualified workers</li>
-				<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Free meet &amp; greet</li>
+		</div>
+		<div class="h3-hero__art">
+			<figure class="h3-hero__photo"><img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-71-1024x922.png" alt="A smiling support worker walking beside a laughing young girl in her wheelchair" width="1024" height="922" fetchpriority="high"></figure>
+			<svg class="h3-hero__doodle" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 168 C 46 128, 6 96, 12 54 C 18 14, 72 2, 100 46 C 128 2, 182 14, 188 54 C 194 96, 154 128, 100 168" pathLength="1"/></svg>
+			<div class="h3-note">
+				<p>You're not a booking here.</p>
+				<strong>You're one of us.</strong>
+				<svg class="h3-note__heart" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg>
+			</div>
+		</div>
+	</div>
+	<a class="h3-scroll" href="#believe"><span>Scroll gently</span><i></i></a>
+	<svg class="h3-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 90, 480 0, 720 30 S 1200 80, 1440 30 V80 H0Z"/></svg>
+</section>
+
+<!-- Belief: words light up as you scroll -------------------------------- -->
+<section class="section h3-believe" id="believe" aria-label="What we believe">
+	<div class="container">
+		<p class="h3-script h3-center">What we believe</p>
+		<p class="h3-words" data-words>The best support does not feel like a service. It feels like someone in your corner. Someone who knows how you take your tea, who notices when you are having a hard day, and who shows up with a smile, every single time.</p>
+	</div>
+</section>
+
+<!-- Story: small moments ------------------------------------------------ -->
+<section class="section h3-story" aria-labelledby="story-title">
+	<div class="container">
+		<div class="h3-head">
+			<p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>The little things</p>
+			<h2 id="story-title" class="section-title">Care Lives in the <span class="hl">Small Moments.</span></h2>
+		</div>
+		<div class="h3-story__grid" data-story>
+			<div class="h3-story__media" aria-hidden="true">
+				<div class="h3-story__frame">
+					<img class="is-on" src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-72-1024x922.png" alt="" width="1024" height="922">
+					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-76-1024x922.png" alt="" width="1024" height="922" loading="lazy">
+					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/social-support-1-1024x922.png" alt="" width="1024" height="922" loading="lazy">
+					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/community-access-1024x922.png" alt="" width="1024" height="922" loading="lazy">
+					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/gardening-1024x922.png" alt="" width="1024" height="922" loading="lazy">
+				</div>
+				<div class="h3-story__dots"><i class="is-on"></i><i></i><i></i><i></i><i></i></div>
+			</div>
+			<ol class="h3-story__steps">
+				<li class="h3-moment is-on">
+					<span class="h3-moment__n">A warm hello</span>
+					<h3>It Starts at the Front Door.</h3>
+					<p>A friendly face you have already met, arriving when we said we would. No strangers, no rushing, just someone glad to see you.</p>
+				</li>
+				<li class="h3-moment">
+					<span class="h3-moment__n">Your way</span>
+					<h3>A Morning That Feels Like Yours.</h3>
+					<p>Showering, dressing and getting ready, done gently and with dignity, at your pace and in the order you like. You are always the one in charge.</p>
+				</li>
+				<li class="h3-moment">
+					<span class="h3-moment__n">Together</span>
+					<h3>Laughter Back in the Kitchen.</h3>
+					<p>Cooking a favourite recipe, sharing a cuppa, a good chat about the footy. Companionship is not an extra. It is the whole point.</p>
+				</li>
+				<li class="h3-moment">
+					<span class="h3-moment__n">Out and about</span>
+					<h3>The World, Within Reach Again.</h3>
+					<p>The café you used to love, a class you have always wanted to try, a visit to family. We help you get there and enjoy being there.</p>
+				</li>
+				<li class="h3-moment">
+					<span class="h3-moment__n">Home</span>
+					<h3>A Home That Feels Like Home.</h3>
+					<p>Fresh sheets, a tidy garden, a fixed tap, a little more space to breathe. The quiet things that make every day a bit easier.</p>
+				</li>
+			</ol>
+		</div>
+	</div>
+</section>
+
+<!-- Promises ------------------------------------------------------------ -->
+<section class="section h3-promises" aria-labelledby="promise-title">
+	<svg class="h3-wave h3-wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 240 -10, 480 80, 720 50 S 1200 0, 1440 50 V0 H0Z"/></svg>
+	<div class="container">
+		<div class="h3-head h3-head--center">
+			<p class="h3-script">From our hearts to yours</p>
+			<h2 id="promise-title" class="section-title">Our Promises to <span class="hl">You.</span></h2>
+		</div>
+		<ul class="h3-cards">
+			<li class="h3-card" data-reveal><svg class="h3-card__heart" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg><h3>We will never rush you.</h3><p>Your pace is the right pace. Every visit is planned with enough time to do things properly and kindly.</p></li>
+			<li class="h3-card" data-reveal><svg class="h3-card__heart" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg><h3>You will always choose your team.</h3><p>Meet your support worker before anything begins. If it does not feel right, we keep looking, at no cost to you.</p></li>
+			<li class="h3-card" data-reveal><svg class="h3-card__heart" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg><h3>We will treat your home with respect.</h3><p>It is your space, your routines and your things. We look after them the way we would want ours looked after.</p></li>
+			<li class="h3-card" data-reveal><svg class="h3-card__heart" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg><h3>We will always be honest with you.</h3><p>Clear NDIS pricing, plain answers and no surprises on your statement. Trust is something we earn every visit.</p></li>
+		</ul>
+	</div>
+</section>
+
+<!-- Team ---------------------------------------------------------------- -->
+<section class="section h3-team" aria-labelledby="team-title">
+	<div class="container">
+		<div class="h3-head h3-head--center">
+			<p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Local Adelaide team</p>
+			<h2 id="team-title" class="section-title">The Hearts Behind <span class="hl">In Charge.</span></h2>
+			<p class="h3-sub">Real people from right here in Adelaide, who chose this work because they care.</p>
+		</div>
+		<ul class="h3-polaroids">
+			<li class="h3-polaroid" data-reveal style="--r:-4deg"><figure><img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Darwin-Owner.png" alt="Darwin" width="400" height="500" loading="lazy"></figure><strong>Darwin</strong><span>Owner</span></li>
+			<li class="h3-polaroid" data-reveal style="--r:3deg"><figure><img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Myra-Business-and-Admin-Manager.png" alt="Myra" width="400" height="500" loading="lazy"></figure><strong>Myra</strong><span>Business &amp; Admin Manager</span></li>
+			<li class="h3-polaroid" data-reveal style="--r:-2deg"><figure><img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Kim-_-Disability-Support-Worker.png" alt="Kim" width="400" height="500" loading="lazy"></figure><strong>Kim</strong><span>Disability Support Worker</span></li>
+			<li class="h3-polaroid" data-reveal style="--r:4deg"><figure><img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/MIchael-Support-Worker.png" alt="Michael" width="400" height="500" loading="lazy"></figure><strong>Michael</strong><span>Support Worker</span></li>
+			<li class="h3-polaroid" data-reveal style="--r:-3deg"><figure><img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Gualy-Disability-and-Commuity-Support-Worker.png" alt="Gualy" width="400" height="500" loading="lazy"></figure><strong>Gualy</strong><span>Disability &amp; Community Support Worker</span></li>
+		</ul>
+	</div>
+</section>
+
+<!-- Welcome doors -------------------------------------------------------- -->
+<section class="section h3-doors" aria-labelledby="doors-title">
+	<div class="container">
+		<div class="h3-head h3-head--center">
+			<p class="h3-script">However you are feeling today</p>
+			<h2 id="doors-title" class="section-title">You Are Welcome <span class="hl">Here.</span></h2>
+			<p class="h3-sub">Reaching out can be the hardest part. Wherever you are starting from, we will take it from here, together.</p>
+		</div>
+		<div class="h3-door-grid">
+			<a class="h3-door" href="#hero-form" data-focus-form data-reveal><span class="h3-door__ico"><svg class="icon icon--user " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><h3>I'm looking for support for myself</h3><p>Tell us a little about you and what would make life easier. No forms to get right, no wrong answers.</p><span class="h3-door__go">Start a gentle chat <svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+			<a class="h3-door" href="#hero-form" data-focus-form data-reveal><span class="h3-door__ico"><svg class="icon icon--users " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><h3>I'm a family member or carer</h3><p>Caring for someone you love is a lot. Let us share the load so you can simply be family again.</p><span class="h3-door__go">Talk to our team <svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+			<a class="h3-door" href="referrals.html" data-reveal><span class="h3-door__ico"><svg class="icon icon--handshake " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7.1-.9l.5.3a4 4 0 0 0 2.8.5L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/></svg></span><h3>I'm a support coordinator</h3><p>Referrals are always welcome. We respond quickly and keep you in the loop from the very first call.</p><span class="h3-door__go">Make a referral <svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+		</div>
+	</div>
+</section>
+
+<!-- Heart + form --------------------------------------------------------- -->
+<section class="section h3-final" aria-labelledby="start-title" data-heart>
+	<svg class="h3-bigheart" viewBox="0 0 200 180" aria-hidden="true"><path d="M100 168 C 46 128, 6 96, 12 54 C 18 14, 72 2, 100 46 C 128 2, 182 14, 188 54 C 194 96, 154 128, 100 168" pathLength="1"/></svg>
+	<div class="container h3-final__inner">
+		<div class="h3-final__copy">
+			<p class="h3-script">Whenever you're ready</p>
+			<h2 id="start-title" class="section-title section-title--light">Let's Start With a <span class="hl">Conversation.</span></h2>
+			<p>No pressure, no waitlist and no paperwork marathon. Just a friendly call back within one business day, then a free meet and greet so you can see if we feel right for you.</p>
+			<ul class="h3-final__list">
+				<li><svg class="icon" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg>Free meet &amp; greet</li>
+				<li><svg class="icon" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg>NDIS, plan managed, self managed and private</li>
+				<li><svg class="icon" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg>Supporting families across Adelaide</li>
 			</ul>
 		</div>
-
 		<div class="form-card" id="hero-form">
 			<div class="form-card__head">
 				<span class="form-card__icon"><svg class="icon icon--heart " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
@@ -214,323 +501,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	</div>
 </section>
 
-<!-- ============ INTRO / ABOUT ============ -->
-<section class="section intro" aria-labelledby="intro-title">
-	<div class="container intro__inner">
-		<div class="intro__media" data-reveal>
-			<figure class="intro__main"><img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-76-1024x922.png" alt="In Charge Services community and support team" width="1024" height="922" loading="lazy" data-parallax></figure>
-			<figure class="intro__small float-y"><img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-72-1024x922.png" alt="Support worker holding a participant's hands" width="1024" height="922" loading="lazy"></figure>
-			<div class="intro__badge">
-				<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-26-300x201.png" alt="Registered NDIS provider" width="96" height="64" loading="lazy">
-				<span><strong>Registered</strong>NDIS provider</span>
-			</div>
-		</div>
-		<div class="intro__content">
-			<span class="eyebrow" data-reveal><span class="eyebrow__mark" aria-hidden="true"></span>About In Charge Services</span>
-			<h2 id="intro-title" class="section-title" data-reveal>Local Adelaide Support That <span class="hl">Puts You First.</span></h2>
-			<p class="section-lead" data-reveal>Welcome to In Charge Services, your dedicated partner in disability support in Adelaide, SA, Australia. At In Charge, we believe in fostering a community where each individual is valued, and our shared connections create a special bond that defines us.</p>
-			<ul class="intro__features" data-reveal>
-				<li><span><svg class="icon icon--shield " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Registered NDIS provider</strong>Audited &amp; compliant</div></li>
-				<li><span><svg class="icon icon--users " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><strong>Matched support workers</strong>Screened, trained, consistent</div></li>
-				<li><span><svg class="icon icon--calendar " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div><strong>Flexible scheduling</strong>Support that fits your week</div></li>
-				<li><span><svg class="icon icon--layers " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span><div><strong>All plan types welcome</strong>NDIS, self &amp; plan managed, private</div></li>
-			</ul>
-			<ul class="intro__stats" data-reveal>
-				<li><strong><span data-count="1">1</span> day</strong><span>Response time</span></li>
-				<li><strong><span data-count="8">8</span></strong><span>Support services</span></li>
-				<li><strong>No</strong><span>Waitlist</span></li>
-				<li><strong>Free</strong><span>Meet &amp; greet</span></li>
-			</ul>
-			<div class="btn-row" data-reveal>
-				<a class="btn btn--dark btn--lg" href="about.html"><span>About Us</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-				<a class="btn btn--primary btn--lg" href="tel:+61871335516"><svg class="icon icon--phone " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>08 7133 5516</span></a>
-			</div>
-		</div>
-	</div>
-</section>
-
-<!-- ============ SERVICES STRIP ============ -->
-<section class="section services" id="services" aria-labelledby="services-title">
-	<div class="grid-bg" aria-hidden="true"></div>
-	<div class="container">
-		<header class="section-head section-head--center" data-reveal>
-			<span class="eyebrow eyebrow--light"><span class="eyebrow__mark" aria-hidden="true"></span>What we can do for you</span>
-			<h2 id="services-title" class="section-title section-title--light">Support for Daily Life and <span class="hl">the Home Around It.</span></h2>
-			<p class="section-lead section-lead--light">Choose the supports you want, when you want them. Everything can be delivered on its own or combined into one simple schedule.</p>
-		</header>
-		<div class="strip" data-reveal>
-							<a class="strip__item is-active" href="personal-care.html">
-					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-71-1024x922.png" alt="Support worker assisting a participant with personal care" width="1024" height="922" loading="lazy">
-					<span class="strip__shade" aria-hidden="true"></span>
-					<span class="strip__tag">Core Support</span>
-					<span class="strip__body">
-						<span class="strip__icon"><svg class="icon icon--heart " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span>
-						<span class="strip__title">Personal Care</span>
-						<span class="strip__text">Respectful help with showering, dressing, grooming, medication prompts and daily routines, at your pace and on your terms.</span>
-						<span class="strip__more">Learn More<svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-					</span>
-				</a>
-							<a class="strip__item" href="social-support.html">
-					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/social-support-1-1024x922.png" alt="Participant enjoying social support with a support worker" width="1024" height="922" loading="lazy">
-					<span class="strip__shade" aria-hidden="true"></span>
-					<span class="strip__tag">Core Support</span>
-					<span class="strip__body">
-						<span class="strip__icon"><svg class="icon icon--users " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
-						<span class="strip__title">Social Support</span>
-						<span class="strip__text">Companionship, appointments, shopping and the confidence to stay connected with the people and places you enjoy.</span>
-						<span class="strip__more">Learn More<svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-					</span>
-				</a>
-							<a class="strip__item" href="community-access.html">
-					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/community-access-1024x922.png" alt="Community access support in Adelaide" width="1024" height="922" loading="lazy">
-					<span class="strip__shade" aria-hidden="true"></span>
-					<span class="strip__tag">Core Support</span>
-					<span class="strip__body">
-						<span class="strip__icon"><svg class="icon icon--map " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m1 6 7-4 8 4 7-4v16l-7 4-8-4-7 4z"/><path d="M8 2v16M16 6v16"/></svg></span>
-						<span class="strip__title">Community Access</span>
-						<span class="strip__text">Get out and about with transport and hands-on support for activities, groups, education and work in your community.</span>
-						<span class="strip__more">Learn More<svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-					</span>
-				</a>
-							<a class="strip__item" href="cleaning.html">
-					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/cleaning-1024x922.png" alt="House cleaning services in Adelaide" width="1024" height="922" loading="lazy">
-					<span class="strip__shade" aria-hidden="true"></span>
-					<span class="strip__tag">Domestic Support</span>
-					<span class="strip__body">
-						<span class="strip__icon"><svg class="icon icon--sparkle " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg></span>
-						<span class="strip__title">Cleaning</span>
-						<span class="strip__text">Regular or one-off house cleaning that keeps your home safe, healthy and easy to move around in.</span>
-						<span class="strip__more">Learn More<svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-					</span>
-				</a>
-							<a class="strip__item" href="gardening.html">
-					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/gardening-1024x922.png" alt="Home gardening services in Adelaide" width="1024" height="922" loading="lazy">
-					<span class="strip__shade" aria-hidden="true"></span>
-					<span class="strip__tag">Domestic Support</span>
-					<span class="strip__body">
-						<span class="strip__icon"><svg class="icon icon--leaf " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.2-6.1 2.4-.5 4.9-2 5.8-3.9"/></svg></span>
-						<span class="strip__title">Gardening</span>
-						<span class="strip__text">Mowing, weeding, pruning and green-waste removal so your yard stays tidy and accessible all year.</span>
-						<span class="strip__more">Learn More<svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-					</span>
-				</a>
-							<a class="strip__item" href="maintenance.html">
-					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/maintenance-1024x922.png" alt="Home maintenance services in Adelaide" width="1024" height="922" loading="lazy">
-					<span class="strip__shade" aria-hidden="true"></span>
-					<span class="strip__tag">Domestic Support</span>
-					<span class="strip__body">
-						<span class="strip__icon"><svg class="icon icon--tool " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg></span>
-						<span class="strip__title">Maintenance</span>
-						<span class="strip__text">Small repairs, safety fixes and odd jobs handled properly. The little things that make a big difference.</span>
-						<span class="strip__more">Learn More<svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-					</span>
-				</a>
-							<a class="strip__item" href="decluttering.html">
-					<img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/maintenance-1-1024x922.png" alt="Decluttering services in Adelaide" width="1024" height="922" loading="lazy">
-					<span class="strip__shade" aria-hidden="true"></span>
-					<span class="strip__tag">Domestic Support</span>
-					<span class="strip__body">
-						<span class="strip__icon"><svg class="icon icon--box " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></span>
-						<span class="strip__title">Decluttering</span>
-						<span class="strip__text">Patient, judgement-free help to sort, organise and reclaim your space, one room at a time.</span>
-						<span class="strip__more">Learn More<svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-					</span>
-				</a>
-					</div>
-		<div class="btn-row btn-row--center services__foot" data-reveal>
-			<a class="btn btn--primary btn--lg" href="services.html"><span>View All Services</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-			<a class="btn btn--white btn--lg" href="continence-assessment.html"><span>Continence Assessment</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-		</div>
-	</div>
-</section>
-
-<!-- ============ STACKED CARDS ============ -->
-<section class="section stack" aria-labelledby="stack-title">
-	<div class="container">
-		<header class="section-head section-head--center" data-reveal>
-			<span class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>How we support you</span>
-			<h2 id="stack-title" class="section-title">One Provider for <span class="hl">Every Part of Your Week.</span></h2>
-			<p class="section-lead">Personal care and household help under one plan, so you are not juggling multiple providers.</p>
-		</header>
-
-		<div class="stack__list">
-			<article class="stack__card" style="--i:0">
-				<div class="stack__text">
-					<div class="stack__meta"><span class="stack__num">01</span><span class="tag">Core Support</span></div>
-					<h3>Personal, Social &amp; Community Support</h3>
-					<p>Respectful, person-centred support delivered at your pace and on your terms, from daily routines to getting out and about in your community.</p>
-					<ul class="ticks">
-													<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><a href="personal-care.html">Personal Care</a></li>
-													<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><a href="social-support.html">Social Support</a></li>
-													<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><a href="community-access.html">Community Access</a></li>
-											</ul>
-					<a class="btn btn--primary" href="https://inchargeservices.com.au/core-support/"><span>Explore Core Support</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-				</div>
-				<figure class="stack__img"><img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-71-1024x922.png" alt="Support worker assisting a participant at home" width="1024" height="922" loading="lazy"></figure>
-			</article>
-
-			<article class="stack__card" style="--i:1">
-				<div class="stack__text">
-					<div class="stack__meta"><span class="stack__num">02</span><span class="tag">Domestic Support</span></div>
-					<h3>A Safe, Tidy &amp; Accessible Home</h3>
-					<p>Practical household help that keeps your home safe, healthy and easy to move around in, all year round.</p>
-					<ul class="ticks">
-													<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><a href="cleaning.html">Cleaning</a></li>
-													<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><a href="gardening.html">Gardening</a></li>
-													<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><a href="maintenance.html">Maintenance</a></li>
-													<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><a href="decluttering.html">Decluttering</a></li>
-											</ul>
-					<a class="btn btn--primary" href="https://inchargeservices.com.au/domestic-support/"><span>Explore Domestic Support</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-				</div>
-				<figure class="stack__img"><img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/cleaning-1024x922.png" alt="House cleaning services in Adelaide" width="1024" height="922" loading="lazy"></figure>
-			</article>
-
-			<article class="stack__card" style="--i:2">
-				<div class="stack__text">
-					<div class="stack__meta"><span class="stack__num">03</span><span class="tag">Using Your NDIS Plan</span></div>
-					<h3>Get the Help You Need From the Funding You Already Have</h3>
-					<p>Our support workers and coordinators listen first, then tailor services to your preferences. Not sure what your plan covers? Ask us, it's free.</p>
-					<ul class="ticks">
-						<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>NDIA (agency) managed</li>
-						<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Plan managed</li>
-						<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Self managed</li>
-						<li><svg class="icon icon--check " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Private clients</li>
-					</ul>
-					<div class="btn-row">
-						<a class="btn btn--primary" href="contact.html"><span>Contact Us</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-						<a class="btn btn--dark" href="https://www.ndis.gov.au/providers/pricing-arrangements" target="_blank" rel="noopener"><span>NDIS Pricing</span><svg class="icon icon--external " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
-					</div>
-				</div>
-				<figure class="stack__img"><img src="https://inchargeservices.com.au/wp-content/uploads/2024/01/Untitled-design-73.png" alt="Reviewing NDIS plan options" width="960" height="1080" loading="lazy"></figure>
-			</article>
-		</div>
-	</div>
-</section>
-
-<!-- ============ WHY ============ -->
-<section class="section why" aria-labelledby="why-title">
-	<div class="grid-bg" aria-hidden="true"></div>
-	<div class="container why__inner">
-		<div class="why__media" data-reveal>
-			<img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Darwin-Owner-scaled.jpg" alt="Darwin, owner of In Charge Services" width="1067" height="1600" loading="lazy" data-parallax>
-			<div class="why__badge">
-				<strong><span data-count="1">1</span> day</strong>
-				<span>Typical response time to a new enquiry</span>
-			</div>
-			<div class="why__team">
-				<div class="avatars" aria-hidden="true">
-											<img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Darwin-Owner.png" alt="" width="44" height="44" loading="lazy">
-											<img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Myra-Business-and-Admin-Manager.png" alt="" width="44" height="44" loading="lazy">
-											<img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Kim-_-Disability-Support-Worker.png" alt="" width="44" height="44" loading="lazy">
-											<img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/MIchael-Support-Worker.png" alt="" width="44" height="44" loading="lazy">
-											<img src="https://inchargeservices.com.au/wp-content/uploads/2024/02/Gualy-Disability-and-Commuity-Support-Worker.png" alt="" width="44" height="44" loading="lazy">
-									</div>
-				<span><strong>Local Adelaide team</strong>Based on Pirie Street</span>
-			</div>
-		</div>
-		<div class="why__content">
-			<span class="eyebrow eyebrow--light" data-reveal><span class="eyebrow__mark" aria-hidden="true"></span>The In Charge difference</span>
-			<h2 id="why-title" class="section-title section-title--light" data-reveal>Support Built Around Your Choices, <span class="hl">Not Our Roster.</span></h2>
-			<p class="section-lead section-lead--light" data-reveal>Our goal is to empower you with services that respect your choices and autonomy. We tailor everything to your needs and goals so you can live independently.</p>
-			<ol class="vtl" data-vtl>
-				<span class="vtl__line" aria-hidden="true"><span></span></span>
-				<li data-reveal><span class="vtl__node"><svg class="icon icon--users " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span><div><h3>You Choose Your Team</h3><p>Meet your support worker before you commit, and stay with the same familiar faces.</p></div></li>
-				<li data-reveal><span class="vtl__node"><svg class="icon icon--layers " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span><div><h3>One Provider, Every Support</h3><p>Personal care and household help under one plan, so you are not juggling multiple providers.</p></div></li>
-				<li data-reveal><span class="vtl__node"><svg class="icon icon--dollar " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><div><h3>Clear NDIS Pricing</h3><p>We charge in line with the NDIS Pricing Arrangements, so there are no surprises on your statement.</p></div></li>
-				<li data-reveal><span class="vtl__node"><svg class="icon icon--pin " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><h3>Local Adelaide Team</h3><p>Based on Pirie Street, supporting participants right across the Adelaide metro area.</p></div></li>
-			</ol>
-			<div class="btn-row" data-reveal>
-				<a class="btn btn--primary btn--lg" href="contact.html"><span>Contact Us</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-				<a class="btn btn--white btn--lg" href="tel:+61871335516"><svg class="icon icon--phone " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>08 7133 5516</span></a>
-			</div>
-		</div>
-	</div>
-</section>
-
-<!-- ============ STEPS ============ -->
-<section class="section steps" aria-labelledby="steps-title">
-	<div class="container">
-		<header class="section-head section-head--center" data-reveal>
-			<span class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Getting started</span>
-			<h2 id="steps-title" class="section-title">Three Simple Steps <span class="hl">to Support.</span></h2>
-			<p class="section-lead">No paperwork marathon and no pressure, just a conversation about what would actually help.</p>
-		</header>
-		<ol class="steps__grid" data-steps>
-			<span class="steps__line" aria-hidden="true"><span></span></span>
-			<li class="step" data-reveal>
-				<span class="step__num">01</span>
-				<span class="step__icon"><svg class="icon icon--chat " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
-				<h3>Tell Us What You Need</h3>
-				<p>Call us or send the form. We'll ask a few questions about your goals, your plan type and the supports you're looking for.</p>
-			</li>
-			<li class="step" data-reveal style="--d:.12s">
-				<span class="step__num">02</span>
-				<span class="step__icon"><svg class="icon icon--handshake " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7.1-.9l.5.3a4 4 0 0 0 2.8.5L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/></svg></span>
-				<h3>Free Meet &amp; Greet</h3>
-				<p>Meet the team and your prospective support worker. If it isn't the right fit, we'll keep looking until it is.</p>
-			</li>
-			<li class="step" data-reveal style="--d:.24s">
-				<span class="step__num">03</span>
-				<span class="step__icon"><svg class="icon icon--calendar " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
-				<h3>Start Your Supports</h3>
-				<p>We agree on a schedule that suits your week, put it in writing and get started, with reviews whenever your needs change.</p>
-			</li>
-		</ol>
-		<div class="btn-row btn-row--center" data-reveal>
-			<a class="btn btn--dark btn--lg" href="#hero-form" data-focus-form><span>Start With Step One</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-		</div>
-	</div>
-</section>
-
-<!-- ============ FAQ ============ -->
-<section class="section faq" aria-labelledby="faq-title">
-	<div class="container faq__inner">
-		<div class="faq__intro" data-reveal>
-			<span class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Questions</span>
-			<h2 id="faq-title" class="section-title">Common Questions, <span class="hl">Answered.</span></h2>
-			<p class="section-lead">Everything you need to know about getting started with In Charge Services.</p>
-			<div class="faq__card">
-				<span class="faq__card-icon"><svg class="icon icon--phone " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
-				<div>
-					<strong>Still have a question?</strong>
-					<span>Our friendly team is here to help.</span>
-				</div>
-				<a class="btn btn--primary" href="tel:+61871335516"><span>08 7133 5516</span></a>
-			</div>
-		</div>
-		<div class="accordion">
-							<details class="accordion__item" data-reveal style="--d:0s" open>
-					<summary><span class="accordion__n">01</span><span class="accordion__q">Do I need an NDIS plan to use In Charge Services?</span><span class="accordion__icon"><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-					<div class="accordion__body"><p>No. We support NDIS participants (agency, plan-managed and self-managed) as well as private clients who simply want reliable help at home. Tell us your situation and we&#039;ll explain your options.</p></div>
-				</details>
-							<details class="accordion__item" data-reveal style="--d:0.05s" >
-					<summary><span class="accordion__n">02</span><span class="accordion__q">How quickly can supports start?</span><span class="accordion__icon"><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-					<div class="accordion__body"><p>Most enquiries get a call back within one business day. After a free meet and greet, supports commonly start within the same week depending on the services and hours you need.</p></div>
-				</details>
-							<details class="accordion__item" data-reveal style="--d:0.1s" >
-					<summary><span class="accordion__n">03</span><span class="accordion__q">Which areas of Adelaide do you cover?</span><span class="accordion__icon"><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-					<div class="accordion__body"><p>We&#039;re based at Level 1, 89 Pirie Street in the Adelaide CBD and support participants right across the Adelaide metropolitan area. Not sure if we reach your suburb? Give us a call.</p></div>
-				</details>
-							<details class="accordion__item" data-reveal style="--d:0.15s" >
-					<summary><span class="accordion__n">04</span><span class="accordion__q">Can I choose or change my support worker?</span><span class="accordion__icon"><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-					<div class="accordion__body"><p>Absolutely. You meet your support worker before supports begin, and if the match isn&#039;t right we&#039;ll find someone who is, at no cost to you.</p></div>
-				</details>
-							<details class="accordion__item" data-reveal style="--d:0.2s" >
-					<summary><span class="accordion__n">05</span><span class="accordion__q">How much does it cost?</span><span class="accordion__icon"><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-					<div class="accordion__body"><p>Our NDIS services are charged in line with the current NDIS Pricing Arrangements and Price Limits. For private and domestic work we&#039;ll give you a clear quote before anything starts.</p></div>
-				</details>
-							<details class="accordion__item" data-reveal style="--d:0.25s" >
-					<summary><span class="accordion__n">06</span><span class="accordion__q">Do you accept referrals from support coordinators?</span><span class="accordion__icon"><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-					<div class="accordion__body"><p>Yes, referrals are always welcome from support coordinators, plan managers, allied health professionals and families. Send the details through our referral page or call us directly.</p></div>
-				</details>
-					</div>
-	</div>
-</section>
-
-<script type="application/ld+json">
-{"@context":"https:\/\/schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need an NDIS plan to use In Charge Services?","acceptedAnswer":{"@type":"Answer","text":"No. We support NDIS participants (agency, plan-managed and self-managed) as well as private clients who simply want reliable help at home. Tell us your situation and we'll explain your options."}},{"@type":"Question","name":"How quickly can supports start?","acceptedAnswer":{"@type":"Answer","text":"Most enquiries get a call back within one business day. After a free meet and greet, supports commonly start within the same week depending on the services and hours you need."}},{"@type":"Question","name":"Which areas of Adelaide do you cover?","acceptedAnswer":{"@type":"Answer","text":"We're based at Level 1, 89 Pirie Street in the Adelaide CBD and support participants right across the Adelaide metropolitan area. Not sure if we reach your suburb? Give us a call."}},{"@type":"Question","name":"Can I choose or change my support worker?","acceptedAnswer":{"@type":"Answer","text":"Absolutely. You meet your support worker before supports begin, and if the match isn't right we'll find someone who is, at no cost to you."}},{"@type":"Question","name":"How much does it cost?","acceptedAnswer":{"@type":"Answer","text":"Our NDIS services are charged in line with the current NDIS Pricing Arrangements and Price Limits. For private and domestic work we'll give you a clear quote before anything starts."}},{"@type":"Question","name":"Do you accept referrals from support coordinators?","acceptedAnswer":{"@type":"Answer","text":"Yes, referrals are always welcome from support coordinators, plan managers, allied health professionals and families. Send the details through our referral page or call us directly."}}]}</script>
-
 </main>
+
 
 <section class="section contact-band" id="contact" aria-labelledby="contact-title">
 	<div class="container">
@@ -731,5 +703,29 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/incharge-services/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
 <script id="ics-main-js" src="../incharge-services/assets/js/main.js?ver=1.3.0"></script>
+<script>
+(function(){
+var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* Words light up while scrolling */
+var w=document.querySelector('[data-words]'),spans=[];
+if(w){var keys=['corner.','tea,','smile,'];
+w.innerHTML=w.textContent.trim().split(/\s+/).map(function(t){return '<span class="w'+(keys.indexOf(t)>-1?' is-key':'')+'">'+t+'</span>';}).join(' ');
+spans=w.querySelectorAll('.w');}
+/* Story */
+var story=document.querySelector('[data-story]');
+if(story){var ms=story.querySelectorAll('.h3-moment'),imgs=story.querySelectorAll('.h3-story__frame img'),dots=story.querySelectorAll('.h3-story__dots i');
+function set(i){[ms,imgs,dots].forEach(function(l){l.forEach(function(e,k){e.classList.toggle('is-on',k===i);});});}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){set(Array.prototype.indexOf.call(ms,e.target));}});},{rootMargin:'-45% 0px -45% 0px'});ms.forEach(function(m){io.observe(m);});}}
+/* Heart draws as the last section arrives */
+var hs=document.querySelector('[data-heart]');
+function tick(){var vh=window.innerHeight;
+if(spans.length){var r=w.getBoundingClientRect(),p=rm?1:Math.max(0,Math.min(1,(vh*.85-r.top)/(r.height+vh*.3))),n=Math.round(p*spans.length);
+spans.forEach(function(s,i){s.classList.toggle('is-lit',i<n);});}
+if(hs){var h=hs.getBoundingClientRect(),q=rm?1:Math.max(0,Math.min(1,(vh-h.top)/(vh*.85)));
+hs.style.setProperty('--draw',(1-q).toFixed(3));hs.classList.toggle('is-full',q>.98);}}
+var raf;window.addEventListener('scroll',function(){cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);},{passive:true});
+window.addEventListener('resize',tick);tick();
+})();
+</script>
 </body>
 </html>
