@@ -19,12 +19,12 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 	<div class="container">
 		<div class="footer-cta" data-reveal>
 			<div>
-				<h2 class="footer-cta__title">Ready to take <em>charge</em> of your support?</h2>
+				<h2 class="footer-cta__title">Ready to Take Charge of Your Support?</h2>
 				<p>Speak with our local Adelaide team today. No waitlist, no pressure.</p>
 			</div>
 			<div class="footer-cta__actions">
-				<a class="btn btn--primary btn--lg" href="<?php echo esc_url( home_url( '/contact-us/' ) ); ?>"><span>Contact Us</span><?php ics_the_icon( 'arrow' ); ?></a>
-				<a class="btn btn--light btn--lg" href="<?php echo esc_attr( ics_tel() ); ?>"><?php ics_the_icon( 'phone' ); ?><span><?php echo esc_html( ics_opt( 'phone' ) ); ?></span></a>
+				<a class="btn btn--dark btn--lg" href="<?php echo esc_url( home_url( '/contact-us/' ) ); ?>"><span>Contact Us</span><?php ics_the_icon( 'arrow' ); ?></a>
+				<a class="btn btn--white btn--lg" href="<?php echo esc_attr( ics_tel() ); ?>"><?php ics_the_icon( 'phone' ); ?><span><?php echo esc_html( ics_opt( 'phone' ) ); ?></span></a>
 			</div>
 		</div>
 
@@ -69,6 +69,8 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 			<span class="acknowledgement__label"><?php ics_the_icon( 'leaf' ); ?>Acknowledgement of Country</span>
 			<p>We acknowledge the traditional owners of the land of the City of Adelaide, the Country of the Kaurna people of the Adelaide Plains, and pay our respect to Elders past, present and future. We recognise and respect their cultural heritage, beliefs and relationship with the land we inhabit, and acknowledge their continuing importance to the Kaurna people living today.</p>
 		</div>
+
+		<div class="footer-word" aria-hidden="true">In Charge Services</div>
 
 		<div class="footer-bottom">
 			<p>Copyright &copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> In Charge Services Pty Ltd. All Rights Reserved.</p>

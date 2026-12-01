@@ -52,7 +52,7 @@
 			<?php ics_primary_menu(); ?>
 			<div class="primary-nav__foot">
 				<a class="btn btn--primary btn--block" href="<?php echo esc_url( home_url( '/contact-us/' ) ); ?>"><span><?php esc_html_e( 'Contact Us', 'incharge' ); ?></span><?php ics_the_icon( 'arrow' ); ?></a>
-				<a class="btn btn--light btn--block" href="<?php echo esc_attr( ics_tel() ); ?>"><?php ics_the_icon( 'phone' ); ?><span><?php echo esc_html( ics_opt( 'phone' ) ); ?></span></a>
+				<a class="btn btn--white btn--block" href="<?php echo esc_attr( ics_tel() ); ?>"><?php ics_the_icon( 'phone' ); ?><span><?php echo esc_html( ics_opt( 'phone' ) ); ?></span></a>
 				<p class="primary-nav__meta"><?php ics_the_icon( 'clock' ); ?><?php echo esc_html( ics_opt( 'hours' ) ); ?></p>
 			</div>
 		</nav>
@@ -61,7 +61,7 @@
 			<a class="phone-circle" href="<?php echo esc_attr( ics_tel() ); ?>" aria-label="<?php echo esc_attr( sprintf( __( 'Call us on %s', 'incharge' ), ics_opt( 'phone' ) ) ); ?>">
 				<?php ics_the_icon( 'phone' ); ?>
 			</a>
-			<a class="btn btn--dark header-cta" href="<?php echo esc_url( home_url( '/contact-us/' ) ); ?>"><span><?php esc_html_e( 'Contact Us', 'incharge' ); ?></span><?php ics_the_icon( 'arrow' ); ?></a>
+			<a class="btn btn--primary header-cta" href="<?php echo esc_url( home_url( '/contact-us/' ) ); ?>"><span><?php esc_html_e( 'Contact Us', 'incharge' ); ?></span><?php ics_the_icon( 'arrow' ); ?></a>
 			<button class="hamburger" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="<?php esc_attr_e( 'Open menu', 'incharge' ); ?>" data-nav-toggle>
 				<span></span><span></span><span></span>
 			</button>

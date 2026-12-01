@@ -67,7 +67,7 @@ add_action( 'after_setup_theme', 'ics_content_width', 0 );
  * Enqueue assets.
  */
 function ics_assets() {
-	wp_enqueue_style( 'ics-fonts', 'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap', array(), null );
+	wp_enqueue_style( 'ics-fonts', 'https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap', array(), null );
 	wp_enqueue_style( 'ics-main', ICS_URI . '/assets/css/main.css', array(), ICS_VERSION );
 	wp_enqueue_script( 'ics-main', ICS_URI . '/assets/js/main.js', array(), ICS_VERSION, true );
 

@@ -35,22 +35,22 @@ function ics_handle_enquiry() {
 		$fail( 'sent' );
 	}
 
-	$first   = isset( $_POST['first_name'] ) ? sanitize_text_field( wp_unslash( $_POST['first_name'] ) ) : '';
-	$last    = isset( $_POST['last_name'] ) ? sanitize_text_field( wp_unslash( $_POST['last_name'] ) ) : '';
+	$name    = isset( $_POST['full_name'] ) ? sanitize_text_field( wp_unslash( $_POST['full_name'] ) ) : '';
 	$phone   = isset( $_POST['phone'] ) ? sanitize_text_field( wp_unslash( $_POST['phone'] ) ) : '';
 	$email   = isset( $_POST['email'] ) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
+	$suburb  = isset( $_POST['suburb'] ) ? sanitize_text_field( wp_unslash( $_POST['suburb'] ) ) : '';
 	$support = isset( $_POST['support'] ) ? sanitize_text_field( wp_unslash( $_POST['support'] ) ) : '';
 	$message = isset( $_POST['message'] ) ? sanitize_textarea_field( wp_unslash( $_POST['message'] ) ) : '';
 	$source  = isset( $_POST['ics_source'] ) ? sanitize_text_field( wp_unslash( $_POST['ics_source'] ) ) : '';
 
-	if ( ! $first || ! $last || ! $phone || ! is_email( $email ) ) {
+	if ( ! $name || ! $phone || ! is_email( $email ) ) {
 		$fail( 'invalid' );
 	}
 
 	$to      = ics_opt( 'enquiry_to' ) ? ics_opt( 'enquiry_to' ) : get_option( 'admin_email' );
-	$subject = sprintf( 'New website enquiry from %s %s', $first, $last );
-	$body    = "Name: {$first} {$last}\nPhone: {$phone}\nEmail: {$email}\nSupport: {$support}\nForm: {$source}\nPage: {$redirect}\n\nMessage:\n{$message}\n";
-	$headers = array( 'Reply-To: ' . $first . ' ' . $last . ' <' . $email . '>' );
+	$subject = sprintf( 'New website enquiry from %s', $name );
+	$body    = "Name: {$name}\nPhone: {$phone}\nEmail: {$email}\nSuburb: {$suburb}\nSupport: {$support}\nForm: {$source}\nPage: {$redirect}\n\nMessage:\n{$message}\n";
+	$headers = array( 'Reply-To: ' . $name . ' <' . $email . '>' );
 
 	$sent = wp_mail( $to, $subject, $body, $headers );
 
@@ -60,7 +60,7 @@ function ics_handle_enquiry() {
 	 * @param array $data Submitted data.
 	 * @param bool  $sent Whether the email was sent.
 	 */
-	do_action( 'ics_enquiry_submitted', compact( 'first', 'last', 'phone', 'email', 'support', 'message', 'source' ), $sent );
+	do_action( 'ics_enquiry_submitted', compact( 'name', 'phone', 'email', 'suburb', 'support', 'message', 'source' ), $sent );
 
 	$fail( $sent ? 'sent' : 'error' );
 }

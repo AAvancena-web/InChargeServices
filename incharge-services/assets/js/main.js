@@ -27,6 +27,7 @@
 			toTop.style.setProperty('--progress', p.toFixed(4));
 		}
 		parallax();
+		timeline();
 		ticking = false;
 	}
 	window.addEventListener('scroll', function () {
@@ -155,9 +156,35 @@
 		});
 	}
 
+	/* Services strip: expand the hovered or focused panel ------------------ */
+	doc.querySelectorAll('.strip').forEach(function (strip) {
+		var items = strip.querySelectorAll('.strip__item');
+		function activate(item) {
+			items.forEach(function (i) { i.classList.toggle('is-active', i === item); });
+		}
+		items.forEach(function (item) {
+			item.addEventListener('mouseenter', function () { activate(item); });
+			item.addEventListener('focus', function () { activate(item); });
+		});
+	});
+
+	/* Vertical timeline progress ------------------------------------------- */
+	var vtl = doc.querySelector('[data-vtl]');
+	var vtlItems = vtl ? vtl.querySelectorAll('li') : [];
+	function timeline() {
+		if (!vtl) { return; }
+		var r = vtl.getBoundingClientRect();
+		var mid = window.innerHeight * 0.6;
+		var p = Math.max(0, Math.min(1, (mid - r.top) / r.height));
+		vtl.style.setProperty('--vtl', reduceMotion ? 1 : p.toFixed(3));
+		vtlItems.forEach(function (li) {
+			li.classList.toggle('is-lit', li.getBoundingClientRect().top + 26 < mid || reduceMotion);
+		});
+	}
+
 	/* Card spotlight follows the cursor ------------------------------------ */
 	if (window.matchMedia('(hover: hover)').matches) {
-		doc.querySelectorAll('.service-card, .post-card').forEach(function (card) {
+		doc.querySelectorAll('.post-card').forEach(function (card) {
 			card.addEventListener('pointermove', function (e) {
 				var r = card.getBoundingClientRect();
 				card.style.setProperty('--mx', (e.clientX - r.left) + 'px');

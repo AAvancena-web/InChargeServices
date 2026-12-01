@@ -206,5 +206,5 @@ function ics_logo( $variant = 'header' ) {
  * @param string $class Extra class.
  */
 function ics_eyebrow( $text, $class = '' ) {
-	printf( '<span class="eyebrow %2$s"><span class="eyebrow__dot" aria-hidden="true"></span>%1$s</span>', esc_html( $text ), esc_attr( $class ) );
+	printf( '<span class="eyebrow %2$s"><span class="eyebrow__mark" aria-hidden="true"></span>%1$s</span>', esc_html( $text ), esc_attr( $class ) );
 }

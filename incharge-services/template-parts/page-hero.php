@@ -11,11 +11,8 @@ $eyebrow = isset( $args['eyebrow'] ) ? $args['eyebrow'] : '';
 $meta    = isset( $args['meta'] ) ? $args['meta'] : '';
 ?>
 <section class="page-hero">
-	<div class="hero__bg" aria-hidden="true">
-		<span class="orb orb--1"></span><span class="orb orb--2"></span>
-		<span class="hero__grid"></span>
-		<span class="diamonds diamonds--a"></span>
-	</div>
+	<div class="page-hero__media" aria-hidden="true"><img src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-82.png' ) ); ?>" alt="" width="1600" height="900"></div>
+	<div class="hero__overlay" aria-hidden="true"></div>
 	<div class="container page-hero__inner">
 		<nav class="breadcrumbs" aria-label="<?php esc_attr_e( 'Breadcrumb', 'incharge' ); ?>">
 			<a href="<?php echo esc_url( home_url( '/' ) ); ?>"><?php ics_the_icon( 'home' ); ?><span>Home</span></a>
