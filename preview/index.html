@@ -308,6 +308,36 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .h3-final__map, .h3-final__map iframe { min-height: 180px; }
 .h3-final__map { margin-top: 24px; }
 @media (max-width: 640px) { .h3-final .form-grid { grid-template-columns: 1fr; } }
+
+/* Getting started steps */
+.h3-steps { background: #fff; }
+.h3-steps + .h3-faq { padding-top: 0; }
+.h3-steps__wrap { position: relative; padding-top: 26px; }
+.h3-steps__list { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 2vw, 30px); }
+.h3-step { position: relative; padding: 56px 28px 32px; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px var(--line); transition: box-shadow .6s var(--ease), transform .6s var(--ease), background .6s; }
+.h3-step h3 { font-size: clamp(1.25rem, 1.1rem + .4vw, 1.5rem); margin-bottom: 8px; }
+.h3-step p { margin: 0; }
+.h3-step__n { position: absolute; z-index: 3; top: -26px; left: 28px; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--navy); color: var(--sky-200); font-weight: 800; font-size: 15px; box-shadow: 0 0 0 6px #fff; transition: background .5s, color .5s, box-shadow .5s; }
+.h3-step.is-lit { background: var(--cream); box-shadow: 0 0 0 1px var(--heart-soft), 0 30px 50px -36px rgba(224, 122, 104, .7); transform: translateY(-4px); }
+.h3-step.is-lit .h3-step__n { background: var(--heart); color: #fff; box-shadow: 0 0 0 6px #fff, 0 0 0 10px var(--heart-soft); }
+.h3-step__note { display: block; margin-top: 14px; font-family: var(--ff-script); font-size: 1.6rem; line-height: 1; color: var(--heart); opacity: 0; transform: translateY(8px); transition: opacity .8s .2s var(--ease), transform .8s .2s var(--ease); }
+.is-done .h3-step__note { opacity: 1; transform: none; }
+.h3-steps__thread { position: absolute; z-index: 2; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.h3-steps__base { stroke: var(--line); stroke-width: 2; stroke-dasharray: 2 8; stroke-linecap: round; }
+.h3-steps__love { stroke: var(--heart); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.h3-steps__traveller { position: absolute; z-index: 4; left: 0; top: 0; width: 0; height: 0; pointer-events: none; }
+.h3-steps__traveller svg { position: absolute; left: -15px; top: -46px; width: 30px; height: 28px; color: var(--heart); filter: drop-shadow(0 6px 8px rgba(224, 122, 104, .4)); opacity: 0; transition: opacity .4s; }
+.is-moving .h3-steps__traveller svg { opacity: 1; animation: h3-beat 1.2s ease-in-out infinite; }
+.is-done .h3-steps__traveller svg { opacity: 1; animation: h3-beat 1.6s ease-in-out infinite; }
+@media (max-width: 900px) {
+	.h3-steps__list { grid-template-columns: 1fr; row-gap: 48px; }
+	.h3-steps__traveller svg { left: 22px; top: -14px; }
+}
+
+/* FAQ call card: compact */
+.h3-callcard { max-width: 400px; padding: 18px 20px; gap: 12px 14px; }
+.h3-callcard__ico { width: 46px; height: 46px; }
+.h3-callcard .btn { min-height: 46px; padding: 10px 18px; }
 </style>
 </head>
 <body class="home wp-singular page-template-default page page-id-12 wp-embed-responsive wp-theme-incharge-services ics-site">
@@ -521,6 +551,26 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 		<div class="h3-plan-band__actions" data-reveal style="--d:.12s">
 			<a class="btn btn--primary btn--lg" href="#contact"><span>Contact Us</span><svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 			<a class="btn btn--white btn--lg" href="https://www.ndis.gov.au/providers/pricing-arrangements" target="_blank" rel="noopener"><span>NDIS Pricing</span><svg class="icon icon--external " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+		</div>
+	</div>
+</section>
+
+<!-- Getting started: steps joined by a thread with a travelling heart --- -->
+<section class="section h3-steps" aria-labelledby="steps-title">
+	<div class="container">
+		<div class="h3-head h3-head--center">
+			<p class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span>Getting started</p>
+			<h2 id="steps-title" class="section-title">Three Simple Steps to <span class="hl">Support.</span></h2>
+			<p class="h3-sub">No paperwork marathon and no pressure, just a conversation about what would actually help.</p>
+		</div>
+		<div class="h3-steps__wrap" data-steps-heart>
+			<svg class="h3-steps__thread" aria-hidden="true"><line class="h3-steps__base"/><line class="h3-steps__love" pathLength="1"/></svg>
+			<span class="h3-steps__traveller" aria-hidden="true"><svg viewBox="0 0 24 22"><use href="#h3-heart"/></svg></span>
+			<ol class="h3-steps__list">
+				<li class="h3-step"><span class="h3-step__n">01</span><h3>Tell Us What You Need</h3><p>Call us or send the form. We'll ask a few questions about your goals, your plan type and the supports you're looking for.</p></li>
+				<li class="h3-step"><span class="h3-step__n">02</span><h3>Free Meet &amp; Greet</h3><p>Meet the team and your prospective support worker. If it isn't the right fit, we'll keep looking until it is.</p></li>
+				<li class="h3-step"><span class="h3-step__n">03</span><h3>Start Your Supports</h3><p>We agree on a schedule that suits your week, put it in writing and get started, with reviews whenever your needs change.</p><span class="h3-step__note">and we stay by your side</span></li>
+			</ol>
 		</div>
 	</div>
 </section>
@@ -760,6 +810,16 @@ if(spans.length){var r=w.getBoundingClientRect(),p=rm?1:Math.max(0,Math.min(1,(v
 spans.forEach(function(s,i){s.classList.toggle('is-lit',i<n);});}
 if(hs){var h=hs.getBoundingClientRect(),q=rm?1:Math.max(0,Math.min(1,(vh-h.top)/(vh*.85)));
 hs.style.setProperty('--draw',(1-q).toFixed(3));hs.classList.toggle('is-full',q>.98);}}
+/* Steps: thread draws between the numbers, a heart travels along it */
+var sw=document.querySelector('[data-steps-heart]');
+if(sw){var ns=sw.querySelectorAll('.h3-step__n'),stp=sw.querySelectorAll('.h3-step'),base=sw.querySelector('.h3-steps__base'),love=sw.querySelector('.h3-steps__love'),trav=sw.querySelector('.h3-steps__traveller'),A,B;
+function measure(){var w=sw.getBoundingClientRect();function c(e){var r=e.getBoundingClientRect();return [r.left-w.left+r.width/2,r.top-w.top+r.height/2];}
+A=c(ns[0]);B=c(ns[ns.length-1]);[base,love].forEach(function(l){l.setAttribute('x1',A[0]);l.setAttribute('y1',A[1]);l.setAttribute('x2',B[0]);l.setAttribute('y2',B[1]);});}
+function stepsTick(){if(!A)measure();var vh=window.innerHeight,r=sw.getBoundingClientRect(),p=rm?1:Math.max(0,Math.min(1,(vh*.8-r.top)/(r.height*.9+vh*.15)));
+love.style.strokeDashoffset=(1-p).toFixed(3);trav.style.transform='translate('+(A[0]+(B[0]-A[0])*p)+'px,'+(A[1]+(B[1]-A[1])*p)+'px)';
+var n=ns.length;stp.forEach(function(s,i){s.classList.toggle('is-lit',p>=i/(n-1)-.001&&p>0.02||i===0&&p>0.02);});sw.classList.toggle('is-done',p>=.999);sw.classList.toggle('is-moving',p>0.02&&p<.999);}
+window.addEventListener('resize',function(){measure();stepsTick();});window.addEventListener('scroll',function(){requestAnimationFrame(stepsTick);},{passive:true});
+window.addEventListener('load',function(){measure();stepsTick();});measure();stepsTick();}
 var raf;window.addEventListener('scroll',function(){cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);},{passive:true});
 window.addEventListener('resize',tick);tick();
 })();
