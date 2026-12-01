@@ -243,6 +243,28 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .h3-map__card div span { font-size: 14.5px; color: var(--muted); }
 .h3-map__card .btn { grid-column: 1 / -1; }
 @media (max-width: 640px) { .h3-final .h3-tiles { grid-template-columns: 1fr; } .h3-map__card { max-width: none; } }
+
+/* FAQ */
+.h3-faq { background: #fff; }
+.h3-faq__inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(32px, 5vw, 96px); align-items: start; }
+.h3-faq__side { position: sticky; top: calc(var(--header-h) + 32px); }
+.h3-faq__side > p:not(.h3-script) { font-size: clamp(1.02rem, 1rem + .25vw, 1.15rem); }
+.h3-callcard { display: grid; grid-template-columns: auto 1fr; gap: 14px 16px; align-items: center; margin-top: 28px; padding: 24px; border-radius: 22px; background: var(--cream); box-shadow: 0 0 0 1px var(--cream-2); }
+.h3-callcard__ico { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: #fff; color: var(--heart); box-shadow: 0 0 0 5px var(--heart-soft); }
+.h3-callcard__ico .icon { animation: h3-beat 1.6s ease-in-out infinite; }
+.h3-callcard strong { display: block; color: var(--ink); font-size: 1.05rem; }
+.h3-callcard div span { font-size: 14px; color: var(--muted); }
+.h3-callcard .btn { grid-column: 1 / -1; }
+.h3-faq__list { display: grid; gap: 12px; }
+.h3-q { border-radius: 20px; background: #fff; box-shadow: 0 0 0 1px var(--line); transition: box-shadow .35s, background .35s; }
+.h3-q[open] { background: var(--cream); box-shadow: 0 0 0 1px var(--heart-soft), 0 24px 40px -30px rgba(224, 122, 104, .6); }
+.h3-q summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 24px; cursor: pointer; list-style: none; font-family: var(--ff-display); font-size: clamp(1.1rem, 1rem + .3vw, 1.3rem); font-weight: 600; color: var(--ink); }
+.h3-q summary::-webkit-details-marker { display: none; }
+.h3-q summary .icon { flex: none; width: 34px; height: 34px; padding: 8px; border-radius: 50%; background: var(--mist); color: var(--ink); transition: transform .35s var(--ease), background .3s; }
+.h3-q[open] summary .icon { transform: rotate(45deg); background: var(--heart); color: #fff; }
+.h3-q p { margin: 0; padding: 0 24px 24px; }
+.h3-q a { color: var(--sky-deep); text-decoration: underline; }
+@media (max-width: 1140px) { .h3-faq__inner { grid-template-columns: 1fr; } .h3-faq__side { position: static; } }
 </style>
 </head>
 <body class="home wp-singular page-template-default page page-id-12 wp-embed-responsive wp-theme-incharge-services ics-site">
@@ -442,6 +464,31 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 			<a class="h3-door" href="referrals.html" data-reveal><span class="h3-door__ico"><svg class="icon icon--handshake " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7.1-.9l.5.3a4 4 0 0 0 2.8.5L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/></svg></span><h3>I'm a support coordinator</h3><p>Referrals are always welcome. We respond quickly and keep you in the loop from the very first call.</p><span class="h3-door__go">Make a referral <svg class="icon icon--arrow " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 		</div>
 	</div>
+</section>
+
+<!-- FAQ ------------------------------------------------------------------ -->
+<section class="section h3-faq" aria-labelledby="faq-title">
+	<div class="container h3-faq__inner">
+		<div class="h3-faq__side">
+			<p class="h3-script">Questions</p>
+			<h2 id="faq-title" class="section-title">Common Questions, <span class="hl">Answered.</span></h2>
+			<p>Everything you need to know about getting started with In Charge Services.</p>
+			<div class="h3-callcard">
+				<span class="h3-callcard__ico"><svg class="icon" viewBox="0 0 24 22" aria-hidden="true"><use href="#h3-heart"/></svg></span>
+				<div><strong>Still have a question?</strong><span>Our friendly team is here to help.</span></div>
+				<a class="btn btn--dark btn--block" href="tel:+61871335516"><svg class="icon icon--phone " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>08 7133 5516</span></a>
+			</div>
+		</div>
+		<div class="h3-faq__list">
+			<details class="h3-q" open><summary><span>Do I need an NDIS plan to use In Charge Services?</span><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. We support NDIS participants (agency, plan-managed and self-managed) as well as private clients who simply want reliable help at home. Tell us your situation and we'll explain your options.</p></details>
+			<details class="h3-q"><summary><span>How quickly can supports start?</span><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Most enquiries get a call back within one business day. After a free meet and greet, supports commonly start within the same week depending on the services and hours you need.</p></details>
+			<details class="h3-q"><summary><span>Which areas of Adelaide do you cover?</span><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>We're based at Level 1, 89 Pirie Street in the Adelaide CBD and support participants right across the Adelaide metropolitan area. Not sure if we reach your suburb? Give us a call.</p></details>
+			<details class="h3-q"><summary><span>Can I choose or change my support worker?</span><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Absolutely. You meet your support worker before supports begin, and if the match isn't right we'll find someone who is, at no cost to you.</p></details>
+			<details class="h3-q"><summary><span>How much does it cost?</span><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Our NDIS services are charged in line with the current NDIS Pricing Arrangements and Price Limits. For private and domestic work we'll give you a clear quote before anything starts.</p></details>
+			<details class="h3-q"><summary><span>Do you accept referrals from support coordinators?</span><svg class="icon icon--plus " viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Yes, referrals are always welcome from support coordinators, plan managers, allied health professionals and families. Send the details through our <a href="referrals.html">referral page</a> or call us directly.</p></details>
+		</div>
+	</div>
+	<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need an NDIS plan to use In Charge Services?", "acceptedAnswer": {"@type": "Answer", "text": "No. We support NDIS participants (agency, plan-managed and self-managed) as well as private clients who simply want reliable help at home. Tell us your situation and we'll explain your options."}}, {"@type": "Question", "name": "How quickly can supports start?", "acceptedAnswer": {"@type": "Answer", "text": "Most enquiries get a call back within one business day. After a free meet and greet, supports commonly start within the same week depending on the services and hours you need."}}, {"@type": "Question", "name": "Which areas of Adelaide do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "We're based at Level 1, 89 Pirie Street in the Adelaide CBD and support participants right across the Adelaide metropolitan area. Not sure if we reach your suburb? Give us a call."}}, {"@type": "Question", "name": "Can I choose or change my support worker?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. You meet your support worker before supports begin, and if the match isn't right we'll find someone who is, at no cost to you."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Our NDIS services are charged in line with the current NDIS Pricing Arrangements and Price Limits. For private and domestic work we'll give you a clear quote before anything starts."}}, {"@type": "Question", "name": "Do you accept referrals from support coordinators?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, referrals are always welcome from support coordinators, plan managers, allied health professionals and families. Send the details through our referral page or call us directly."}}]}</script>
 </section>
 
 <!-- Get in touch: heart + contact + form --------------------------------------------------------- -->
