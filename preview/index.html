@@ -209,13 +209,13 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .h3-panel { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; background: var(--ink-2); transition: flex .7s var(--ease); }
 .h3-panel img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s var(--ease); }
 .h3-panel::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(31,40,51,.94) 0%, rgba(31,40,51,.3) 55%, rgba(31,40,51,.1) 100%); transition: background .6s; }
-.h3-panel__inner { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; padding: 28px 14px 28px 20px; color: #fff; }
+.h3-panel__inner { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; padding: 28px 12px 28px 18px; color: #fff; }
 .h3-panel__num { font-size: 13px; font-weight: 800; letter-spacing: .08em; color: var(--sky); margin-bottom: 4px; }
-.h3-panel h3 { margin: 0; color: #fff; font-size: clamp(1.15rem, .9rem + .55vw, 1.6rem); line-height: 1.15; }
+.h3-panel h3 { margin: 0; color: #fff; font-size: clamp(1.05rem, .85rem + .45vw, 1.4rem); line-height: 1.15; }
 .h3-panel__desc { display: block; max-width: 380px; max-height: 0; opacity: 0; overflow: hidden; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,.82); transition: all .6s var(--ease); }
 .h3-panel__go { display: inline-flex; align-items: center; gap: 8px; max-height: 0; opacity: 0; overflow: hidden; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--sky-200); transition: all .6s var(--ease); }
 .h3-panels:hover .h3-panel, .h3-panels:focus-within .h3-panel { flex: .8 1 0; }
-.h3-panels .h3-panel:hover, .h3-panels .h3-panel:focus-visible { flex: 2.4 1 0; }
+.h3-panels .h3-panel:hover, .h3-panels .h3-panel:focus-visible { flex: 2 1 0; }
 .h3-panel:hover img, .h3-panel:focus-visible img { transform: scale(1.06); }
 .h3-panel:hover .h3-panel__desc, .h3-panel:focus-visible .h3-panel__desc { max-height: 8em; opacity: 1; margin-top: 12px; }
 .h3-panel:hover .h3-panel__go, .h3-panel:focus-visible .h3-panel__go { max-height: 2em; opacity: 1; margin-top: 16px; }
