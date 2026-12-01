@@ -168,6 +168,28 @@
 		});
 	});
 
+	/* Count up numbers when they come into view ---------------------------- */
+	var counters = doc.querySelectorAll('[data-count]');
+	if ('IntersectionObserver' in window && !reduceMotion) {
+		var cio = new IntersectionObserver(function (entries) {
+			entries.forEach(function (e) {
+				if (!e.isIntersecting) { return; }
+				cio.unobserve(e.target);
+				var end = parseInt(e.target.getAttribute('data-count'), 10) || 0;
+				var start = null;
+				function step(ts) {
+					if (!start) { start = ts; }
+					var p = Math.min(1, (ts - start) / 1200);
+					e.target.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+					if (p < 1) { requestAnimationFrame(step); }
+				}
+				e.target.textContent = '0';
+				requestAnimationFrame(step);
+			});
+		}, { threshold: 0.6 });
+		counters.forEach(function (c) { cio.observe(c); });
+	}
+
 	/* Vertical timeline progress ------------------------------------------- */
 	var vtl = doc.querySelector('[data-vtl]');
 	var vtlItems = vtl ? vtl.querySelectorAll('li') : [];

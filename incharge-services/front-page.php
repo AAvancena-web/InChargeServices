@@ -61,23 +61,37 @@ $faqs     = array(
 	</div>
 </section>
 
-<!-- ============ STATEMENT ============ -->
-<section class="section statement" aria-labelledby="statement-title">
-	<div class="container">
-		<h2 id="statement-title" class="statement__title" data-reveal><span class="hl-line">Support that respects your choices</span> and puts your goals first.</h2>
-		<p class="statement__body" data-reveal style="--d:.08s">
-			<span class="hl">In Charge Services</span> <span class="ichip"><?php ics_the_icon( 'award' ); ?></span> helps NDIS participants and private clients <span class="ichip"><?php ics_the_icon( 'users' ); ?></span> live independently, at home <span class="ichip"><?php ics_the_icon( 'home' ); ?></span> and in their community, <span class="ichip"><?php ics_the_icon( 'map' ); ?></span> right across Adelaide.
-		</p>
-		<p class="statement__small" data-reveal style="--d:.14s">Personal care, social support, community access, cleaning, gardening, maintenance, decluttering and continence assessment, delivered by one local team with clear NDIS pricing.</p>
-		<ul class="pillbar" data-reveal style="--d:.2s">
-			<li><span><?php ics_the_icon( 'shield' ); ?></span>Registered NDIS provider</li>
-			<li><span><?php ics_the_icon( 'users' ); ?></span>Matched support workers</li>
-			<li><span><?php ics_the_icon( 'calendar' ); ?></span>Flexible scheduling</li>
-			<li><span><?php ics_the_icon( 'layers' ); ?></span>All plan types welcome</li>
-		</ul>
-		<div class="btn-row btn-row--center" data-reveal style="--d:.26s">
-			<a class="btn btn--dark btn--lg" href="#services"><span>Explore Our Services</span><?php ics_the_icon( 'arrow' ); ?></a>
-			<a class="btn btn--outline btn--lg" href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>"><span>About Our Team</span></a>
+<!-- ============ INTRO / ABOUT ============ -->
+<section class="section intro" aria-labelledby="intro-title">
+	<div class="container intro__inner">
+		<div class="intro__media" data-reveal>
+			<figure class="intro__main"><img src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-76-1024x922.png' ) ); ?>" alt="In Charge Services community and support team" width="1024" height="922" loading="lazy" data-parallax></figure>
+			<figure class="intro__small float-y"><img src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-72-1024x922.png' ) ); ?>" alt="Support worker holding a participant's hands" width="1024" height="922" loading="lazy"></figure>
+			<div class="intro__badge">
+				<img src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-26-300x201.png' ) ); ?>" alt="Registered NDIS provider" width="96" height="64" loading="lazy">
+				<span><strong>Registered</strong>NDIS provider</span>
+			</div>
+		</div>
+		<div class="intro__content">
+			<span class="eyebrow" data-reveal><span class="eyebrow__mark" aria-hidden="true"></span>About In Charge Services</span>
+			<h2 id="intro-title" class="section-title" data-reveal>Local Adelaide Support That <span class="hl">Puts You First.</span></h2>
+			<p class="section-lead" data-reveal>Welcome to In Charge Services, your dedicated partner in disability support in Adelaide, SA, Australia. At In Charge, we believe in fostering a community where each individual is valued, and our shared connections create a special bond that defines us.</p>
+			<ul class="intro__features" data-reveal>
+				<li><span><?php ics_the_icon( 'shield' ); ?></span><div><strong>Registered NDIS provider</strong>Audited &amp; compliant</div></li>
+				<li><span><?php ics_the_icon( 'users' ); ?></span><div><strong>Matched support workers</strong>Screened, trained, consistent</div></li>
+				<li><span><?php ics_the_icon( 'calendar' ); ?></span><div><strong>Flexible scheduling</strong>Support that fits your week</div></li>
+				<li><span><?php ics_the_icon( 'layers' ); ?></span><div><strong>All plan types welcome</strong>NDIS, self &amp; plan managed, private</div></li>
+			</ul>
+			<ul class="intro__stats" data-reveal>
+				<li><strong><span data-count="1">1</span> day</strong><span>Response time</span></li>
+				<li><strong><span data-count="8">8</span></strong><span>Support services</span></li>
+				<li><strong>No</strong><span>Waitlist</span></li>
+				<li><strong>Free</strong><span>Meet &amp; greet</span></li>
+			</ul>
+			<div class="btn-row" data-reveal>
+				<a class="btn btn--dark btn--lg" href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>"><span>About Us</span><?php ics_the_icon( 'arrow' ); ?></a>
+				<a class="btn btn--primary btn--lg" href="<?php echo esc_attr( ics_tel() ); ?>"><?php ics_the_icon( 'phone' ); ?><span><?php echo esc_html( ics_opt( 'phone' ) ); ?></span></a>
+			</div>
 		</div>
 	</div>
 </section>

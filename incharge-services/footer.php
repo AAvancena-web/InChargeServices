@@ -70,8 +70,6 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 			<p>We acknowledge the traditional owners of the land of the City of Adelaide, the Country of the Kaurna people of the Adelaide Plains, and pay our respect to Elders past, present and future. We recognise and respect their cultural heritage, beliefs and relationship with the land we inhabit, and acknowledge their continuing importance to the Kaurna people living today.</p>
 		</div>
 
-		<div class="footer-word" aria-hidden="true">In Charge Services</div>
-
 		<div class="footer-bottom">
 			<p>Copyright &copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> In Charge Services Pty Ltd. All Rights Reserved.</p>
 			<p><?php echo esc_html( ics_opt( 'credit_text' ) ); ?></p>
