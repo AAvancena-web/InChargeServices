@@ -801,3 +801,24 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 	.card-grid, .card-grid--2, .chips-row, .steps__grid--4 { grid-template-columns: 1fr; }
 	.wide-figure { aspect-ratio: 4 / 3; }
 }
+
+/* Inner page banner with compact enquiry form ------------------------------ */
+.page-hero--form .page-hero__inner { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr); gap: clamp(32px, 5vw, 88px); align-items: center; }
+.page-hero--form .page-hero__title { font-size: clamp(2.3rem, 1.5rem + 2.6vw, 4rem); }
+.form-card--compact { max-width: 480px; width: 100%; justify-self: end; padding: clamp(22px, 2.2vw, 30px); border-radius: 22px; }
+.form-card--compact .form-card__head { margin-bottom: 18px; }
+.form-card--compact .form-card__title { font-size: clamp(1.25rem, 1.1rem + .5vw, 1.55rem); margin: 0; }
+.form-card--compact .form-card__head p { margin: 2px 0 0; font-size: 13.5px; color: var(--muted); }
+.form-card--compact .form-grid { gap: 10px; margin-bottom: 14px; }
+.form-card--compact .form-note { margin-top: 12px; }
+.select-wrap::after { content: ""; position: absolute; right: 18px; top: 50%; width: 8px; height: 8px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+.ics-form select { padding-right: 44px; cursor: pointer; }
+.input-ico select { padding-left: 46px !important; }
+.ics-form select:focus { outline: none; border-color: var(--sky); background: #fff; box-shadow: 0 0 0 4px var(--sky-50); }
+@media (max-width: 1080px) {
+	.page-hero--form .page-hero__inner { grid-template-columns: 1fr; }
+	.form-card--compact { justify-self: start; max-width: 560px; }
+}
+@media (max-width: 480px) {
+	.form-card--compact .form-grid { grid-template-columns: 1fr; }
+}
