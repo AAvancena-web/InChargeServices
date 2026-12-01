@@ -38,12 +38,13 @@ Pages built with Elementor render full width between the new global header and f
 ## Design notes
 
 - Brand colours from the current site (navy `#36465B`, deep navy `#1F2833`, sky `#6FB2CB`, light sky `#ADD8E6`), current logos, photography and copy.
-- Typography upgraded to Plus Jakarta Sans with Fraunces italic accents.
+- Typography upgraded to Fraunces (display serif headings) with Plus Jakarta Sans for body text.
+- Full width photo banner, expanding service photo strip, stacked numbered cards, owner photo with animated timeline, outlined step numbers, map with contact tiles.
 - Container max width 1440px on desktop and laptop, 1880px from 1920px screens.
 - Banner: H1, paragraph and CTAs on the left, enquiry form on the right. Banner content shows immediately (no reveal animation).
 - Phone icon in a dark circle with a sky ring sits to the left of the hamburger menu.
 - Floating "Call Now" button at the bottom centre on mobile.
-- Every service card and news card is a single clickable link.
+- Every service panel and news card is a single clickable link.
 - All CTAs use solid backgrounds. No em dashes in any content or eyebrow.
 - Centred titles and paragraphs have no max width.
 - Scroll reveal, parallax, marquee, card spotlight, animated step line, scroll progress bar, all disabled for users who prefer reduced motion.
