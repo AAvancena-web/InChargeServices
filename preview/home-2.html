@@ -103,12 +103,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .h2-svc { display: grid; grid-template-columns: 48px 1fr 44px; gap: 16px; align-items: center; padding: 18px 4px; border-bottom: 1px solid var(--line); transition: padding .35s var(--ease), background .35s var(--ease); }
 .h2-svc__num { font-family: var(--ff-display); font-size: 15px; color: var(--muted); }
 .h2-svc__name { display: block; font-family: var(--ff-display); font-size: clamp(1.3rem, 1.1rem + .6vw, 1.75rem); color: var(--ink); line-height: 1.2; transition: color .3s; }
-.h2-svc__desc { display: grid; grid-template-rows: 0fr; opacity: 0; font-size: 15px; line-height: 1.6; transition: grid-template-rows .45s var(--ease), opacity .35s, margin .35s; }
-.h2-svc__desc { overflow: hidden; }
+.h2-svc__desc { display: block; max-height: 0; overflow: hidden; opacity: 0; font-size: 15px; line-height: 1.6; transition: max-height .45s var(--ease), opacity .35s, margin .35s; }
 .h2-svc__go { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--mist); color: var(--ink); transition: background .3s, color .3s, transform .3s var(--ease); }
 .h2-svc.is-active { padding-inline: 16px; background: var(--sky-50); border-radius: 16px; border-bottom-color: transparent; }
 .h2-svc.is-active .h2-svc__num { color: var(--sky-deep); }
-.h2-svc.is-active .h2-svc__desc { grid-template-rows: 1fr; opacity: 1; margin-top: 6px; }
+.h2-svc.is-active .h2-svc__desc { max-height: 6em; opacity: 1; margin-top: 6px; }
 .h2-svc.is-active .h2-svc__go { background: var(--ink); color: #fff; transform: rotate(-45deg); }
 .h2-explorer__media { position: sticky; top: calc(var(--header-h) + 32px); }
 .h2-explorer__frame { aspect-ratio: 4 / 4.4; border-radius: 28px; overflow: hidden; background: var(--sky-100); box-shadow: var(--shadow-lg); }
@@ -184,7 +183,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .h2-callcard { display: grid; grid-template-columns: auto 1fr; gap: 14px 16px; align-items: center; margin-top: 28px; padding: 24px; border-radius: 22px; background: #fff; box-shadow: var(--shadow); }
 .h2-callcard__ico { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--ink); color: #fff; box-shadow: 0 0 0 5px var(--sky-200); }
 .h2-callcard strong { display: block; color: var(--ink); font-size: 1.05rem; }
-.h2-callcard span { font-size: 14px; color: var(--muted); }
+.h2-callcard div span { font-size: 14px; color: var(--muted); }
 .h2-callcard .btn { grid-column: 1 / -1; }
 .h2-callcard .btn span { color: inherit; font-size: inherit; }
 .h2-faq__list { display: grid; gap: 12px; }
@@ -209,7 +208,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	.h2 .h2-head--split { grid-template-columns: 1fr; }
 	.h2-explorer { grid-template-columns: 1fr; }
 	.h2-explorer__media { display: none; }
-	.h2-svc .h2-svc__desc { grid-template-rows: 1fr; opacity: 1; margin-top: 4px; }
+	.h2-svc .h2-svc__desc { max-height: none; opacity: 1; margin-top: 4px; }
 	.h2-svc.is-active { padding-inline: 4px; background: none; border-bottom-color: var(--line); border-radius: 0; }
 	.h2-svc.is-active .h2-svc__go { transform: none; background: var(--mist); color: var(--ink); }
 }
