@@ -28,7 +28,7 @@ function ics_defaults() {
 		'hero_form'       => '',
 		'contact_form'    => '',
 		'show_contact'    => true,
-		'credit_text'     => 'Website proudly designed by Sassy Marketing and Communications',
+		'credit_text'     => '',
 	);
 }
 

@@ -72,7 +72,7 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 
 		<div class="footer-bottom">
 			<p>Copyright &copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> In Charge Services Pty Ltd. All Rights Reserved.</p>
-			<p><?php echo esc_html( ics_opt( 'credit_text' ) ); ?></p>
+			<?php if ( ics_opt( 'credit_text' ) ) : ?><p><?php echo esc_html( ics_opt( 'credit_text' ) ); ?></p><?php endif; ?>
 		</div>
 	</div>
 </footer>
