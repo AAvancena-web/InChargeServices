@@ -454,3 +454,28 @@
 	.h3-polaroids--team .h3-polaroid { flex-basis: calc(50% - 10px); }
 }
 @media (max-width: 640px) { .h3-cards--values .h3-card { flex-basis: 100%; } }
+
+/* About: values in one balanced row of five */
+.h3-cards--values { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 24px); }
+.h3-cards--values .h3-card { min-width: 0; padding: 36px 20px 28px; }
+.h3-cards--values .h3-card h3 { font-size: 1.75rem; }
+@media (max-width: 1140px) { .h3-cards--values { grid-template-columns: repeat(6, 1fr); } .h3-cards--values .h3-card { grid-column: span 2; } .h3-cards--values .h3-card:nth-child(4) { grid-column: 2 / span 2; } }
+@media (max-width: 640px) { .h3-cards--values { grid-template-columns: 1fr; } .h3-cards--values .h3-card, .h3-cards--values .h3-card:nth-child(4) { grid-column: auto; } }
+
+/* About: team in one row, photos no larger than their 170px source */
+.h3-polaroids--team { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: clamp(12px, 1.4vw, 20px); }
+.h3-polaroids--team .h3-polaroid { max-width: none; padding: 14px 10px 16px; }
+.h3-polaroids--team .h3-polaroid figure { width: 100%; max-width: 150px; aspect-ratio: 1; margin: 0 auto 12px; border-radius: 50%; background: none; }
+.h3-polaroids--team .h3-polaroid img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.h3-polaroids--team .h3-polaroid strong { font-size: 1.6rem; }
+.h3-polaroids--team .h3-polaroid span { font-size: 13px; line-height: 1.35; display: block; }
+@media (max-width: 1140px) { .h3-polaroids--team { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 900px) {
+	.h3-polaroids--team { grid-template-columns: repeat(6, 1fr); }
+	.h3-polaroids--team .h3-polaroid { grid-column: span 2; flex-basis: auto; }
+	.h3-polaroids--team .h3-polaroid:nth-child(7) { grid-column: 3 / span 2; }
+}
+@media (max-width: 520px) {
+	.h3-polaroids--team { grid-template-columns: repeat(4, 1fr); }
+	.h3-polaroids--team .h3-polaroid:nth-child(7) { grid-column: 2 / span 2; }
+}
