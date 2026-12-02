@@ -33,14 +33,6 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 				<?php ics_logo( 'footer' ); ?>
 				<p>NDIS registered provider supporting participants and private clients across the Adelaide metropolitan area with personal care, community and domestic support.</p>
 				<img class="footer-badge" src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-26-300x201.png' ) ); ?>" alt="Registered NDIS provider" width="150" height="100" loading="lazy">
-				<div class="social">
-					<?php if ( ics_opt( 'facebook' ) ) : ?>
-						<a href="<?php echo esc_url( ics_opt( 'facebook' ) ); ?>" target="_blank" rel="noopener" aria-label="Facebook"><?php ics_the_icon( 'facebook' ); ?></a>
-					<?php endif; ?>
-					<?php if ( ics_opt( 'instagram' ) ) : ?>
-						<a href="<?php echo esc_url( ics_opt( 'instagram' ) ); ?>" target="_blank" rel="noopener" aria-label="Instagram"><?php ics_the_icon( 'instagram' ); ?></a>
-					<?php endif; ?>
-				</div>
 			</div>
 			<div class="footer-col">
 				<h3 class="footer-title">Core Services</h3>
@@ -62,6 +54,14 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 					<li><?php ics_the_icon( 'phone' ); ?><a href="<?php echo esc_attr( ics_tel() ); ?>"><?php echo esc_html( ics_opt( 'phone' ) ); ?></a></li>
 					<li><?php ics_the_icon( 'clock' ); ?><span><?php echo esc_html( ics_opt( 'hours_short' ) ); ?></span></li>
 				</ul>
+				<div class="social">
+					<?php if ( ics_opt( 'facebook' ) ) : ?>
+						<a href="<?php echo esc_url( ics_opt( 'facebook' ) ); ?>" target="_blank" rel="noopener" aria-label="Facebook"><?php ics_the_icon( 'facebook' ); ?></a>
+					<?php endif; ?>
+					<?php if ( ics_opt( 'instagram' ) ) : ?>
+						<a href="<?php echo esc_url( ics_opt( 'instagram' ) ); ?>" target="_blank" rel="noopener" aria-label="Instagram"><?php ics_the_icon( 'instagram' ); ?></a>
+					<?php endif; ?>
+				</div>
 			</div>
 		</div>
 
