@@ -42,6 +42,7 @@ function ics_slug_layouts() {
 			'referrals'                                => 'referrals',
 			'careers'                                  => 'careers',
 			'contact-us'                               => 'contact',
+			'thank-you'                                => 'thanks',
 		)
 	);
 }
@@ -344,7 +345,7 @@ function ics_page( $section, $post_id = 0 ) {
 				'show_plan_band'    => $is_service && 'cleaning' !== $key,
 				'show_related'      => 0 === strpos( $layout, 'service:' ),
 				'show_extras'       => true,
-				'show_get_in_touch' => 'referrals' !== $layout,
+				'show_get_in_touch' => ! in_array( $layout, array( 'referrals', 'thanks' ), true ),
 			);
 			$raw = function_exists( 'get_field' ) ? get_field( 'page_options', $post_id ) : null;
 			if ( is_array( $raw ) ) {

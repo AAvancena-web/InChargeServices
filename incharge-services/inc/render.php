@@ -42,6 +42,11 @@ function ics_page_extras() {
 function ics_render_page() {
 	$layout = ics_layout();
 
+	if ( 'thanks' === $layout ) {
+		ics_render_thanks();
+		return;
+	}
+
 	if ( 'default' === $layout ) {
 		if ( ics_is_elementor_page() ) {
 			ics_render_landing();

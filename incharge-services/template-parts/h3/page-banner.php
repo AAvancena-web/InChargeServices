@@ -8,7 +8,7 @@
 $a       = isset( $args ) && is_array( $args ) ? $args : array();
 $page_id = isset( $a['post_id'] ) ? (int) $a['post_id'] : get_queried_object_id();
 $d       = ics_page( 'banner', $page_id );
-foreach ( array( 'eyebrow', 'title', 'lead', 'image', 'preselect' ) as $k ) {
+foreach ( array( 'eyebrow', 'title', 'lead', 'image', 'preselect', 'show_form' ) as $k ) {
 	if ( isset( $a[ $k ] ) ) {
 		$d[ $k ] = $a[ $k ];
 	}

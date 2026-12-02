@@ -1053,3 +1053,13 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 /* User sitemap: full width */
 .ics-landing__prose:has(.wsp-container) { max-width: none; }
 .ics-landing .wsp-container ul { columns: 4 220px; }
+
+/* Thank-you page */
+.ics-thanks__steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 26px); margin: 0 0 40px; padding: 0; list-style: none; counter-reset: none; }
+.ics-thanks__step { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 34px 26px 30px; border-radius: 24px; background: #fff; box-shadow: 0 0 0 1px var(--line), 0 30px 50px -40px rgba(31, 40, 51, .4); text-align: center; color: var(--slate); }
+.ics-thanks__step strong { font-family: var(--ff-display); font-size: 1.35rem; font-weight: 600; color: var(--ink); }
+.ics-thanks__ico { display: grid; place-items: center; width: 56px; height: 56px; margin-bottom: 6px; border-radius: 50%; background: var(--sky-50, #eaf4f8); color: var(--sky-deep); }
+.ics-thanks__ico .icon { width: 24px; height: 24px; }
+.ics-thanks__n { position: absolute; top: 16px; left: 18px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 800; }
+.ics-thanks__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+@media (max-width: 900px) { .ics-thanks__steps { grid-template-columns: 1fr; } }
