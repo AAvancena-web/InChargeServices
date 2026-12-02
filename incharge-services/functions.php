@@ -128,6 +128,18 @@ function ics_elementor_support() {
 add_action( 'after_setup_theme', 'ics_elementor_support' );
 
 /**
+ * Claim Elementor Pro's archive and single locations so leftover theme builder
+ * templates don't replace the theme's own news and post layouts.
+ *
+ * @param object $manager Elementor theme locations manager.
+ */
+function ics_elementor_locations( $manager ) {
+	$manager->register_location( 'archive' );
+	$manager->register_location( 'single' );
+}
+add_action( 'elementor/theme/register_locations', 'ics_elementor_locations' );
+
+/**
  * Cleaner excerpt.
  */
 add_filter(

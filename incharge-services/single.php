@@ -10,13 +10,7 @@ get_header();
 while ( have_posts() ) :
 	the_post();
 
-	if ( ics_is_elementor_page() ) :
-		echo '<div class="builder-content">';
-		the_content();
-		echo '</div>';
-		continue;
-	endif;
-
+	$builder = ics_is_elementor_page();
 	$cats = get_the_category_list( ', ' );
 	$meta = '<span>' . ics_icon( 'calendar' ) . esc_html( get_the_date() ) . '</span>';
 	if ( $cats ) {
@@ -42,10 +36,10 @@ while ( have_posts() ) :
 	<div class="section section--content">
 		<div class="container">
 			<article id="post-<?php the_ID(); ?>" <?php post_class( 'entry' ); ?>>
-				<?php if ( has_post_thumbnail() ) : ?>
+				<?php if ( has_post_thumbnail() && ! $builder ) : ?>
 					<figure class="entry__media"><?php the_post_thumbnail( 'large' ); ?></figure>
 				<?php endif; ?>
-				<div class="prose">
+				<div class="<?php echo $builder ? 'builder-content' : 'prose'; ?>">
 					<?php the_content(); ?>
 				</div>
 				<?php
