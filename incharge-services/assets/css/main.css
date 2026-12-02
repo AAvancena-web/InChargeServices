@@ -1063,3 +1063,8 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 .ics-thanks__n { position: absolute; top: 16px; left: 18px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 8px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 800; }
 .ics-thanks__ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 @media (max-width: 900px) { .ics-thanks__steps { grid-template-columns: 1fr; } }
+
+/* Thank-you banner: centred */
+.page-hero:has(~ .ics-thanks) .page-hero__inner { text-align: center; justify-items: center; }
+.page-hero:has(~ .ics-thanks) .page-hero__lead { margin-inline: auto; }
+.page-hero:has(~ .ics-thanks) .eyebrow { justify-content: center; }
