@@ -612,3 +612,6 @@
 @media (max-width: 640px) { .ics-cf7 .form-grid, .ics-cf7 .chips-grid { grid-template-columns: 1fr; } }
 .ics-cf7 .hidden-fields-container { display: none; }
 .ics-cf7 fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+
+/* Banner paragraph: full width on large screens */
+@media (min-width: 1141px) { .h3-hero__lead { max-width: none; } }
