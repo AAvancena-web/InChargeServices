@@ -1049,3 +1049,7 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 .ics-landing .wsp-container ul { columns: 3 240px; column-gap: 32px; }
 .ics-landing .wsp-container li { break-inside: avoid; }
 .ics-landing .wsp-container h2, .ics-landing .wsp-container .wsp-pages-title { display: none; }
+
+/* User sitemap: full width */
+.ics-landing__prose:has(.wsp-container) { max-width: none; }
+.ics-landing .wsp-container ul { columns: 4 220px; }
