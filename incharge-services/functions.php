@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ICS_VERSION', '2.2.1' );
+define( 'ICS_VERSION', '2.2.2' );
 define( 'ICS_DIR', get_template_directory() );
 define( 'ICS_URI', get_template_directory_uri() );
 
