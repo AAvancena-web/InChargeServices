@@ -107,27 +107,27 @@ function ics_wpf_definitions() {
 			'reply'   => '{field_id="20"}',
 			'thanks'  => 'Thank you for the referral. Our team will be in touch within one business day.',
 			'fields'  => array(
-				1  => ics_wpf_field( 'text', 'Client name', array( 'required' => true, 'css' => 'ics-half ics-group ics-group--client' ) ),
-				2  => ics_wpf_field( 'email', 'Client email', array( 'css' => 'ics-half ics-group-pad' ) ),
-				3  => ics_wpf_field( 'text', 'Client address', array( 'required' => true ) ),
-				4  => ics_wpf_field( 'text', 'Client diagnosis', array( 'css' => 'ics-half' ) ),
-				5  => ics_wpf_field( 'text', 'Client mobility', array( 'css' => 'ics-half' ) ),
+				1  => ics_wpf_field( 'text', 'Client name', array( 'required' => true, 'placeholder' => 'Client name *', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--user ics-group ics-group--client' ) ),
+				2  => ics_wpf_field( 'email', 'Client email', array( 'placeholder' => 'Client email', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--mail ics-group-pad' ) ),
+				3  => ics_wpf_field( 'text', 'Client address', array( 'required' => true, 'placeholder' => 'Client address *', 'hide_label' => true, 'css' => 'ics-ico ics-ico--pin' ) ),
+				4  => ics_wpf_field( 'text', 'Client diagnosis', array( 'placeholder' => 'Client diagnosis', 'hide_label' => true, 'css' => 'ics-half' ) ),
+				5  => ics_wpf_field( 'text', 'Client mobility', array( 'placeholder' => 'Client mobility', 'hide_label' => true, 'css' => 'ics-half' ) ),
 				6  => ics_wpf_field( 'radio', 'Client gender', array( 'choices' => array( 'Male', 'Female', 'Other' ), 'css' => 'ics-chips' ) ),
-				7  => ics_wpf_field( 'textarea', 'Client goals', array( 'size' => 'small' ) ),
+				7  => ics_wpf_field( 'textarea', 'Client goals', array( 'size' => 'small', 'placeholder' => 'Client goals', 'hide_label' => true ) ),
 				8  => ics_wpf_field( 'checkbox', 'Core services', array( 'choices' => array( 'Personal Care', 'In Home Support', 'Community Access and Special Support' ), 'css' => 'ics-chips ics-group ics-group--support' ) ),
 				9  => ics_wpf_field( 'checkbox', 'Domestic services', array( 'choices' => array( 'Cleaning', 'Gardening', 'Maintenance', 'Decluttering' ), 'css' => 'ics-chips' ) ),
 				10 => ics_wpf_field( 'checkbox', 'Other assessment', array( 'choices' => array( 'Continence Assessment' ), 'css' => 'ics-chips' ) ),
-				11 => ics_wpf_field( 'text', 'Days, times and number of hours support is required' ),
+				11 => ics_wpf_field( 'text', 'Days, times and number of hours support is required', array( 'placeholder' => 'Days, times and number of hours support is required', 'hide_label' => true ) ),
 				12 => ics_wpf_field( 'radio', 'Mobility support required?', array( 'choices' => $yn, 'css' => 'ics-chips ics-half' ) ),
 				13 => ics_wpf_field( 'radio', 'Personal care required?', array( 'choices' => $yn, 'css' => 'ics-chips ics-half' ) ),
 				14 => ics_wpf_field( 'radio', 'Medication support needs?', array( 'choices' => $yn, 'css' => 'ics-chips ics-half' ) ),
 				15 => ics_wpf_field( 'radio', 'Vehicle required by the care worker?', array( 'choices' => $yn, 'css' => 'ics-chips ics-half' ) ),
-				18 => ics_wpf_field( 'text', 'Referrer name', array( 'css' => 'ics-half ics-group ics-group--referrer' ) ),
-				19 => ics_wpf_field( 'text', 'Phone number', array( 'css' => 'ics-half ics-group-pad' ) ),
-				20 => ics_wpf_field( 'email', 'Email', array( 'required' => true, 'css' => 'ics-half' ) ),
-				21 => ics_wpf_field( 'text', 'Address', array( 'css' => 'ics-half' ) ),
-				22 => ics_wpf_field( 'textarea', 'Special request or other information', array( 'size' => 'small' ) ),
-				23 => ics_wpf_field( 'textarea', 'Anything else to add?', array( 'size' => 'small' ) ),
+				18 => ics_wpf_field( 'text', 'Referrer name', array( 'placeholder' => 'Referrer name', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--user ics-group ics-group--referrer' ) ),
+				19 => ics_wpf_field( 'text', 'Phone number', array( 'placeholder' => 'Phone number', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--phone ics-group-pad' ) ),
+				20 => ics_wpf_field( 'email', 'Email', array( 'required' => true, 'placeholder' => 'Email *', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--mail' ) ),
+				21 => ics_wpf_field( 'text', 'Address', array( 'placeholder' => 'Address', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--pin' ) ),
+				22 => ics_wpf_field( 'textarea', 'Special request or other information', array( 'size' => 'small', 'placeholder' => 'Special request or other information', 'hide_label' => true ) ),
+				23 => ics_wpf_field( 'textarea', 'Anything else to add?', array( 'size' => 'small', 'placeholder' => 'Anything else to add?', 'hide_label' => true ) ),
 				24 => ics_wpf_field( 'checkbox', 'Participant consent', array( 'required' => true, 'choices' => array( 'I agree this participant has provided their verbal or written consent for this referral.' ), 'css' => 'ics-consent' ) ),
 			),
 		),
@@ -139,11 +139,11 @@ function ics_wpf_definitions() {
 			'thanks'  => 'Thanks for applying! Please email your résumé to ' . ics_opt( 'email' ) . ' if you have not already, and we will be in touch soon.',
 			'fields'  => array(
 				1 => ics_wpf_field( 'radio', 'Position', array( 'required' => true, 'choices' => array( 'Support Worker', 'Domestic Worker', 'Either' ), 'default' => 'Support Worker', 'css' => 'ics-chips' ) ),
-				2 => ics_wpf_field( 'text', 'Full name', array( 'required' => true, 'css' => 'ics-half' ) ),
-				3 => ics_wpf_field( 'text', 'Phone', array( 'required' => true, 'css' => 'ics-half' ) ),
-				4 => ics_wpf_field( 'email', 'Email', array( 'required' => true, 'css' => 'ics-half' ) ),
-				5 => ics_wpf_field( 'text', 'Suburb', array( 'css' => 'ics-half' ) ),
-				6 => ics_wpf_field( 'textarea', 'Tell us about yourself, your experience and your availability', array( 'size' => 'medium' ) ),
+				2 => ics_wpf_field( 'text', 'Full name', array( 'required' => true, 'placeholder' => 'Full name *', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--user' ) ),
+				3 => ics_wpf_field( 'text', 'Phone', array( 'required' => true, 'placeholder' => 'Phone *', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--phone' ) ),
+				4 => ics_wpf_field( 'email', 'Email', array( 'required' => true, 'placeholder' => 'Email *', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--mail' ) ),
+				5 => ics_wpf_field( 'text', 'Suburb', array( 'placeholder' => 'Suburb', 'hide_label' => true, 'css' => 'ics-half ics-ico ics-ico--pin' ) ),
+				6 => ics_wpf_field( 'textarea', 'Tell us about yourself, your experience and your availability', array( 'size' => 'medium', 'placeholder' => 'Tell us about yourself, your experience and your availability', 'hide_label' => true ) ),
 			),
 		),
 	);
@@ -240,6 +240,49 @@ function ics_wpf_install() {
 	}
 }
 add_action( 'admin_init', 'ics_wpf_install' );
+
+/**
+ * Bring forms created by an earlier theme version up to date (placeholders,
+ * hidden labels and icon classes), keeping any other edits made in WPForms.
+ */
+function ics_wpf_upgrade() {
+	$rev = 2;
+	if ( ! ics_wpf_active() || ! current_user_can( 'manage_options' ) || (int) get_option( 'ics_wpf_rev' ) >= $rev ) {
+		return;
+	}
+	try {
+		foreach ( ics_wpf_definitions() as $kind => $def ) {
+			$id = ics_wpf_form_id( $kind );
+			if ( ! $id ) {
+				continue;
+			}
+			$data = json_decode( get_post_field( 'post_content', $id ), true );
+			if ( ! is_array( $data ) || empty( $data['fields'] ) ) {
+				continue;
+			}
+			foreach ( $def['fields'] as $fid => $field ) {
+				if ( ! isset( $data['fields'][ $fid ] ) || $data['fields'][ $fid ]['type'] !== $field['type'] || isset( $field['choices'] ) ) {
+					continue;
+				}
+				$data['fields'][ $fid ]['placeholder'] = $field['placeholder'];
+				$data['fields'][ $fid ]['css']         = $field['css'];
+				if ( ! empty( $field['label_hide'] ) ) {
+					$data['fields'][ $fid ]['label_hide'] = '1';
+				}
+			}
+			wp_update_post(
+				array(
+					'ID'           => $id,
+					'post_content' => wp_slash( wp_json_encode( $data ) ),
+				)
+			);
+		}
+		update_option( 'ics_wpf_rev', $rev, false );
+	} catch ( \Throwable $e ) {
+		return;
+	}
+}
+add_action( 'admin_init', 'ics_wpf_upgrade', 20 );
 
 /**
  * Tidy choice defaults on the theme's forms (WPForms treats any "default"
