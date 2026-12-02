@@ -371,6 +371,11 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /* Doors: CTA as a real button */
 .h3-door__go { min-height: 50px; margin-top: 8px; padding: 12px 24px; border-radius: 12px; background: var(--ink); color: #fff; font-size: 15px; transition: background .3s, color .3s, transform .3s var(--ease); }
 .h3-door:hover .h3-door__go, .h3-door:focus-visible .h3-door__go { background: var(--heart); color: #fff; transform: translateY(-2px); }
+
+/* Hearts throughout the page */
+.h3 > section:not(.h3-hero) { position: relative; isolation: isolate; overflow: clip; }
+.h3-hearts--section svg { bottom: auto; top: var(--y); }
+.h3-services .h3-hearts--section, .h3-plan-band .h3-hearts--section, .h3-final .h3-hearts--section { opacity: .8; }
 </style>
 </head>
 <body class="home wp-singular page-template-default page page-id-12 wp-embed-responsive wp-theme-incharge-services ics-site">
@@ -859,6 +864,13 @@ love.style.strokeDashoffset=(1-p).toFixed(3);trav.style.transform='translate('+(
 var n=ns.length;stp.forEach(function(s,i){s.classList.toggle('is-lit',p>=i/(n-1)-.001&&p>0.02||i===0&&p>0.02);});sw.classList.toggle('is-done',p>=.999);sw.classList.toggle('is-moving',p>0.02&&p<.999);}
 window.addEventListener('resize',function(){measure();stepsTick();});window.addEventListener('scroll',function(){requestAnimationFrame(stepsTick);},{passive:true});
 window.addEventListener('load',function(){measure();stepsTick();});measure();stepsTick();}
+/* Floating hearts in every section, like the banner */
+if(!rm){document.querySelectorAll('.h3 > section:not(.h3-hero)').forEach(function(sec){
+var n=Math.max(5,Math.min(14,Math.round(sec.offsetHeight/220))),box=document.createElement('div');box.className='h3-hearts h3-hearts--section';box.setAttribute('aria-hidden','true');
+for(var i=0;i<n;i++){var s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 24 22');
+s.innerHTML='<use href="#h3-heart"/>';if(i%2)s.setAttribute('class','is-sky');
+s.style.cssText='--x:'+(3+Math.random()*94).toFixed(1)+'%;--y:'+(15+Math.random()*85).toFixed(1)+'%;--s:'+(8+Math.random()*9).toFixed(0)+'px;--t:'+(15+Math.random()*10).toFixed(1)+'s;--dl:-'+(Math.random()*20).toFixed(1)+'s';
+box.appendChild(s);}sec.insertBefore(box,sec.firstChild);});}
 var raf;window.addEventListener('scroll',function(){cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);},{passive:true});
 window.addEventListener('resize',tick);tick();
 })();
