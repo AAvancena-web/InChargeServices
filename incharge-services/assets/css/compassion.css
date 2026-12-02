@@ -424,3 +424,33 @@
 @media (max-width: 640px) { .h3-trust { grid-template-columns: 1fr; text-align: left; } }
 .h3-hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
 @media (max-width: 640px) { .h3-hero-ctas .btn { flex: 1 1 100%; } }
+
+/* About page */
+.h3-about-intro__inner { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 6vw, 112px); align-items: center; }
+.h3-about-intro__photo { margin: 0; aspect-ratio: 1 / .92; border-radius: 48% 52% 46% 54% / 55% 50% 50% 45%; overflow: hidden; box-shadow: 0 50px 90px -40px rgba(54, 70, 91, .5); animation: h3-blob 14s ease-in-out infinite; }
+.h3-about-intro__photo img { width: 100%; height: 100%; object-fit: cover; }
+.h3 .h3-lead { font-size: clamp(1.08rem, 1rem + .35vw, 1.3rem); line-height: 1.8; margin: 0; }
+.h3-mv { background: var(--cream); }
+.h3-mv__grid { display: grid; grid-template-columns: 1fr .85fr 1fr; gap: clamp(18px, 2.4vw, 36px); align-items: center; }
+.h3-mv__card { padding: clamp(28px, 3vw, 44px); border-radius: 28px; background: #fff; box-shadow: 0 0 0 1px var(--cream-2), 0 30px 50px -36px rgba(31, 40, 51, .35); text-align: center; }
+.h3-mv__card > p:last-child { margin: 0; font-family: var(--ff-display); font-size: clamp(1.2rem, 1.05rem + .45vw, 1.5rem); line-height: 1.4; color: var(--ink); }
+.h3-mv__ico { display: inline-grid; place-items: center; width: 60px; height: 60px; margin-bottom: 14px; border-radius: 50%; background: var(--heart-soft); color: var(--heart-ink); }
+.h3-mv__ico .icon { width: 24px; height: 24px; }
+.h3-mv__photo { margin: 0; aspect-ratio: 910 / 1024; border-radius: 999px 999px 28px 28px; overflow: hidden; box-shadow: 0 40px 70px -40px rgba(54, 70, 91, .55); }
+.h3-mv__photo img { width: 100%; height: 100%; object-fit: cover; }
+.h3-values { padding-top: clamp(80px, 9vw, 136px); }
+.h3-cards--values { display: flex; flex-wrap: wrap; justify-content: center; }
+.h3-cards--values .h3-card { flex: 0 1 calc((100% - 3 * clamp(16px, 2vw, 28px)) / 4); min-width: 240px; }
+.h3-cards--values .h3-card:nth-child(5) { --r: -1.5deg; --d: .4s; }
+.h3-team { background: #fff; }
+.h3-polaroids--team { display: flex; flex-wrap: wrap; justify-content: center; }
+.h3-polaroids--team .h3-polaroid { flex: 0 1 calc((100% - 3 * clamp(14px, 2vw, 32px)) / 4); max-width: 280px; }
+.h3-polaroid img { aspect-ratio: auto; }
+@media (max-width: 900px) {
+	.h3-about-intro__inner { grid-template-columns: 1fr; text-align: center; }
+	.h3-about-intro__photo { max-width: 480px; margin-inline: auto; }
+	.h3-mv__grid { grid-template-columns: 1fr; }
+	.h3-mv__photo { max-width: 300px; margin-inline: auto; order: -1; }
+	.h3-polaroids--team .h3-polaroid { flex-basis: calc(50% - 10px); }
+}
+@media (max-width: 640px) { .h3-cards--values .h3-card { flex-basis: 100%; } }
