@@ -992,3 +992,9 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 	.ics-wpf div.wpforms-container-full .wpforms-form .ics-group-pad { margin-top: 0; padding-top: 0; }
 }
 .group-card[id] { scroll-margin-top: 130px; }
+
+/* Bigger menu text */
+.primary-nav .menu > li > a { font-size: 17px; white-space: nowrap; }
+.primary-nav .sub-menu a { font-size: 16px; }
+@media (max-width: 1280px) { .primary-nav .menu > li > a { padding: 12px 8px; font-size: 16px; } .primary-nav .menu > li > a::before { left: 8px; right: 8px; } }
+@media (max-width: 1140px) { .primary-nav .menu > li > a { padding: 16px 2px; font-size: 20px; } .primary-nav .sub-menu a { font-size: 17px; } }
