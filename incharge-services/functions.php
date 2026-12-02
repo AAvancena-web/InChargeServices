@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ICS_VERSION', '1.1.0' );
+define( 'ICS_VERSION', '2.0.0' );
 define( 'ICS_DIR', get_template_directory() );
 define( 'ICS_URI', get_template_directory_uri() );
 
@@ -18,6 +18,12 @@ require ICS_DIR . '/inc/icons.php';
 require ICS_DIR . '/inc/customizer.php';
 require ICS_DIR . '/inc/enquiry.php';
 require ICS_DIR . '/inc/menus.php';
+require ICS_DIR . '/inc/content-home.php';
+require ICS_DIR . '/inc/content-pages.php';
+require ICS_DIR . '/inc/content-about.php';
+require ICS_DIR . '/inc/acf.php';
+require ICS_DIR . '/inc/cf7.php';
+require ICS_DIR . '/inc/render.php';
 
 /**
  * Theme setup.
@@ -67,9 +73,11 @@ add_action( 'after_setup_theme', 'ics_content_width', 0 );
  * Enqueue assets.
  */
 function ics_assets() {
-	wp_enqueue_style( 'ics-fonts', 'https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap', array(), null );
+	wp_enqueue_style( 'ics-fonts', 'https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Caveat:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap', array(), null );
 	wp_enqueue_style( 'ics-main', ICS_URI . '/assets/css/main.css', array(), ICS_VERSION );
+	wp_enqueue_style( 'ics-compassion', ICS_URI . '/assets/css/compassion.css', array( 'ics-main' ), ICS_VERSION );
 	wp_enqueue_script( 'ics-main', ICS_URI . '/assets/js/main.js', array(), ICS_VERSION, true );
+	wp_enqueue_script( 'ics-compassion', ICS_URI . '/assets/js/compassion.js', array( 'ics-main' ), ICS_VERSION, true );
 
 	if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
 		wp_enqueue_script( 'comment-reply' );

@@ -208,3 +208,47 @@ function ics_logo( $variant = 'header' ) {
 function ics_eyebrow( $text, $class = '' ) {
 	printf( '<span class="eyebrow %2$s"><span class="eyebrow__mark" aria-hidden="true"></span>%1$s</span>', esc_html( $text ), esc_attr( $class ) );
 }
+
+/**
+ * Services in panel order (core, continence assessment, domestic), with the
+ * content key used by the service page layouts.
+ *
+ * @return array
+ */
+function ics_panel_services() {
+	$s     = ics_services();
+	$keys  = array(
+		'Personal Care'         => 'personal-care',
+		'Social Support'        => 'social-support',
+		'Community Access'      => 'community-access',
+		'Cleaning'              => 'cleaning',
+		'Gardening'             => 'gardening',
+		'Maintenance'           => 'maintenance',
+		'Decluttering'          => 'decluttering',
+		'Continence Assessment' => 'continence-assessment',
+	);
+	$out   = array();
+	$add   = function ( $item, $group ) use ( &$out, $keys ) {
+		$item['group'] = $group;
+		$item['key']   = isset( $keys[ $item['title'] ] ) ? $keys[ $item['title'] ] : sanitize_title( $item['title'] );
+		$out[]         = $item;
+	};
+	foreach ( $s['core']['items'] as $item ) {
+		$add( $item, __( 'Core Support', 'incharge' ) );
+	}
+	$add(
+		array(
+			'title' => 'Continence Assessment',
+			'text'  => 'A private, practical assessment with a plan and products that suit your routine.',
+			'url'   => home_url( '/continence-assessment/' ),
+			'img'   => '2024/01/Untitled-design-73.png',
+			'alt'   => 'Continence assessment',
+			'icon'  => 'check-circle',
+		),
+		__( 'Assessments', 'incharge' )
+	);
+	foreach ( $s['domestic']['items'] as $item ) {
+		$add( $item, __( 'Domestic Support', 'incharge' ) );
+	}
+	return apply_filters( 'ics_panel_services', $out );
+}

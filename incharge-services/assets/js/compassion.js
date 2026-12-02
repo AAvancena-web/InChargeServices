@@ -2,7 +2,7 @@
 var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* Words light up while scrolling */
 var w=document.querySelector('[data-words]'),spans=[];
-if(w){var keys=['corner.','tea,','smile,'];
+if(w){var keys=(w.getAttribute('data-keys')||'corner., tea,, smile,').split(/,\s+/).map(function(k){return k.trim();});
 w.innerHTML=w.textContent.trim().split(/\s+/).map(function(t){return '<span class="w'+(keys.indexOf(t)>-1?' is-key':'')+'">'+t+'</span>';}).join(' ');
 spans=w.querySelectorAll('.w');}
 /* Story */

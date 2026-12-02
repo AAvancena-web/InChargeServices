@@ -9,7 +9,8 @@ $context = isset( $args['context'] ) ? $args['context'] : 'hero';
 $anchor  = 'hero' === $context ? 'hero-form' : 'contact-form';
 $uid     = 'f-' . $context;
 $status  = isset( $_GET['enquiry'], $_GET['ics_form'] ) && sanitize_key( wp_unslash( $_GET['ics_form'] ) ) === $anchor ? sanitize_key( wp_unslash( $_GET['enquiry'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-$btn     = 'hero' === $context ? __( 'Request My Call Back', 'incharge' ) : __( 'Send My Enquiry', 'incharge' );
+$btn     = __( 'Request My Call Back', 'incharge' );
+$support = isset( $args['support'] ) && $args['support'] ? $args['support'] : 'Personal Care';
 $chips   = array( 'Personal Care', 'Social Support', 'Community Access', 'Cleaning', 'Gardening', 'Maintenance', 'Decluttering', 'Continence Assessment', 'Not sure yet' );
 ?>
 <form class="ics-form" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>" method="post" novalidate data-ics-form>
@@ -28,7 +29,7 @@ $chips   = array( 'Personal Care', 'Social Support', 'Community Access', 'Cleani
 	<input type="hidden" name="ics_anchor" value="<?php echo esc_attr( $anchor ); ?>">
 	<input type="hidden" name="ics_source" value="<?php echo esc_attr( $context ); ?>">
 	<input type="hidden" name="ics_ts" value="<?php echo esc_attr( time() ); ?>">
-	<?php wp_nonce_field( 'ics_enquiry', 'ics_nonce' ); ?>
+	<input type="hidden" name="ics_nonce" value="<?php echo esc_attr( wp_create_nonce( 'ics_enquiry' ) ); ?>">
 	<div class="hp-field" aria-hidden="true">
 		<label for="<?php echo esc_attr( $uid ); ?>-website">Website</label>
 		<input type="text" id="<?php echo esc_attr( $uid ); ?>-website" name="ics_website" tabindex="-1" autocomplete="off">
@@ -38,7 +39,7 @@ $chips   = array( 'Personal Care', 'Social Support', 'Community Access', 'Cleani
 		<legend><?php esc_html_e( 'What support do you need?', 'incharge' ); ?></legend>
 		<?php foreach ( $chips as $i => $chip ) : ?>
 			<label class="chip">
-				<input type="radio" name="support" value="<?php echo esc_attr( $chip ); ?>" <?php checked( 0, $i ); ?>>
+				<input type="radio" name="support" value="<?php echo esc_attr( $chip ); ?>" <?php checked( $support, $chip ); ?>>
 				<span><?php echo esc_html( $chip ); ?></span>
 			</label>
 		<?php endforeach; ?>

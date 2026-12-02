@@ -70,4 +70,7 @@
 </header>
 <div class="nav-overlay" data-nav-close hidden></div>
 
-<main id="main" class="site-main">
+<main id="main" class="site-main h3<?php echo is_front_page() ? '' : ' h3--inner'; ?>">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+	<symbol id="h3-heart" viewBox="0 0 24 22"><path d="M12 21s-8.5-5.2-10.6-10.4C-.2 6.4 2.5 1.5 7 1.5c2.3 0 3.9 1.3 5 3 1.1-1.7 2.7-3 5-3 4.5 0 7.2 4.9 5.6 9.1C20.5 15.8 12 21 12 21z" fill="currentColor"/></symbol>
+</svg>

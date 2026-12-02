@@ -5,29 +5,15 @@
  * @package incharge
  */
 
-?>
-</main>
-
-<?php
-if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) ) {
-	get_template_part( 'template-parts/contact-band' );
+if ( ics_show_get_in_touch() ) {
+	get_template_part( 'template-parts/h3/get-in-touch' );
 }
 ?>
+</main>
 
 <footer class="site-footer">
 	<div class="footer-glow" aria-hidden="true"></div>
 	<div class="container">
-		<div class="footer-cta" data-reveal>
-			<div>
-				<h2 class="footer-cta__title">Ready to Take Charge of Your Support?</h2>
-				<p>Speak with our local Adelaide team today. No waitlist, no pressure.</p>
-			</div>
-			<div class="footer-cta__actions">
-				<a class="btn btn--dark btn--lg" href="<?php echo esc_url( home_url( '/contact-us/' ) ); ?>"><span>Contact Us</span><?php ics_the_icon( 'arrow' ); ?></a>
-				<a class="btn btn--white btn--lg" href="<?php echo esc_attr( ics_tel() ); ?>"><?php ics_the_icon( 'phone' ); ?><span><?php echo esc_html( ics_opt( 'phone' ) ); ?></span></a>
-			</div>
-		</div>
-
 		<div class="footer-grid">
 			<div class="footer-col">
 				<h3 class="footer-title">Core Services</h3>
