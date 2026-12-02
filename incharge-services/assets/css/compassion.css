@@ -479,3 +479,74 @@
 	.h3-polaroids--team { grid-template-columns: repeat(4, 1fr); }
 	.h3-polaroids--team .h3-polaroid:nth-child(7) { grid-column: 2 / span 2; }
 }
+
+/* ==========================================================================
+   Inner pages: older building blocks restyled in the homepage language
+   ========================================================================== */
+.h3--inner .section--mist { background: var(--cream); }
+.h3--inner .section-head { margin-bottom: clamp(40px, 5vw, 64px); }
+
+/* Intro: soft blob photo, round inset photo, pinned-note badge */
+.h3--inner .intro { background: #fff; }
+.h3--inner .intro::before { display: none; }
+.h3--inner .intro__main { border-radius: 48% 52% 46% 54% / 55% 50% 50% 45%; box-shadow: 0 50px 90px -40px rgba(54, 70, 91, .5); animation: h3-blob 14s ease-in-out infinite; }
+.h3--inner .intro__small { width: 40%; aspect-ratio: 1; border-radius: 50%; border: 8px solid #fff; }
+.h3--inner .intro__badge { border-radius: 6px; background: #fffdf8; transform: rotate(-4deg); box-shadow: 0 24px 40px -20px rgba(31, 40, 51, .4); }
+.h3--inner .intro__badge strong { font-family: var(--ff-script); font-size: 1.5rem; line-height: 1; }
+.h3--inner .intro__features li { border-radius: 20px; box-shadow: 0 0 0 1px var(--cream-2); }
+.h3--inner .intro__features li > span { border-radius: 50%; background: var(--heart-soft); color: var(--heart-ink); }
+.h3--inner .intro__features li:hover { box-shadow: 0 30px 50px -36px rgba(224, 122, 104, .6), 0 0 0 1px var(--heart-soft); }
+.h3--inner .intro__features li:hover > span { background: var(--heart-ink); color: #fff; }
+
+/* Info cards: centred, heart-soft icons, warm hover */
+.h3--inner .card-grid .info-card { align-items: center; text-align: center; }
+.h3--inner .info-card { border-radius: 28px; box-shadow: 0 0 0 1px var(--cream-2), 0 24px 40px -36px rgba(31, 40, 51, .35); }
+.h3--inner .info-card:hover { box-shadow: 0 30px 50px -36px rgba(224, 122, 104, .6), 0 0 0 1px var(--heart-soft); }
+.h3--inner .info-card__icon { width: 60px; height: 60px; border-radius: 50%; background: var(--heart-soft); color: var(--heart-ink); }
+.h3--inner .card-grid .info-card .btn { align-self: center; }
+.h3--inner .info-card--dark { background: var(--navy); overflow: hidden; isolation: isolate; box-shadow: 0 40px 70px -40px rgba(31, 40, 51, .7); }
+.h3--inner .info-card--dark::after { content: ""; position: absolute; z-index: -1; right: -60px; bottom: -70px; width: 240px; height: 216px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 180'%3E%3Cpath d='M100 168 C 46 128, 6 96, 12 54 C 18 14, 72 2, 100 46 C 128 2, 182 14, 188 54 C 194 96, 154 128, 100 168' fill='none' stroke='%23e07a68' stroke-width='3' opacity='.5'/%3E%3C/svg%3E") no-repeat center / contain; }
+.h3--inner .info-card--dark .info-card__icon { background: var(--sky); color: var(--ink); }
+.h3--inner .ticklist .icon { background: var(--heart-soft); color: var(--heart-ink); }
+.h3--inner .info-card--dark .ticklist .icon { background: rgba(255, 255, 255, .14); color: var(--sky-200); }
+.h3--inner .prose ul li::marker { color: var(--heart-ink); }
+.h3--inner .prose blockquote { border-left-color: var(--heart); background: var(--cream); border-radius: 0 24px 24px 0; }
+
+/* Services overview columns */
+.h3--inner .group-card { text-align: left; }
+.h3--inner .card-grid .group-card { align-items: stretch; }
+.h3--inner .card-grid .group-card > .info-card__icon, .h3--inner .card-grid .group-card > h3, .h3--inner .card-grid .group-card > p { align-self: center; text-align: center; }
+.h3--inner .group-card__list a { border-radius: 18px; background: var(--cream); }
+.h3--inner .group-card__list a:hover { background: var(--heart-soft); }
+.h3--inner .group-card__list a > .icon { color: var(--heart-ink); }
+
+/* Related services: centred cards with a real button */
+.h3--inner .related { background: #fff; }
+.h3--inner .related .section-head--split { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px; }
+.h3--inner .post-card { border-radius: 28px; box-shadow: 0 0 0 1px var(--cream-2), 0 24px 40px -36px rgba(31, 40, 51, .35); }
+.h3--inner .post-card:hover { box-shadow: 0 30px 50px -36px rgba(224, 122, 104, .6), 0 0 0 1px var(--heart-soft); }
+.h3--inner .related .post-card__body { align-items: center; text-align: center; }
+.h3--inner .post-card__date { color: var(--heart-ink); }
+.h3--inner .related .service-card__more { align-self: center; gap: 8px; padding: 12px 22px; border-radius: 12px; background: var(--ink); color: #fff; letter-spacing: .06em; transition: background .3s; }
+.h3--inner .related .service-card__more .icon { width: 16px; height: 16px; padding: 0; background: none; color: inherit; }
+.h3--inner .related .post-card:hover .service-card__more { background: var(--heart-ink); }
+
+/* Careers roles and long forms */
+.h3--inner .tag-pill { background: var(--heart-soft); color: var(--heart-ink); }
+.h3--inner .form-card--long { border-radius: 28px; box-shadow: 0 50px 90px -50px rgba(31, 40, 51, .45), 0 0 0 1px var(--cream-2); }
+.h3--inner .form-card__icon { background: var(--heart-soft); color: var(--heart-ink); }
+
+/* Funding split turned into a navy band (service pages) */
+.h3--inner .h3-funding { background: radial-gradient(ellipse at 85% 50%, rgba(224, 122, 104, .22), transparent 55%), radial-gradient(ellipse at 0% 0%, rgba(111, 178, 203, .25), transparent 50%), var(--navy); color: rgba(255, 255, 255, .82); }
+.h3--inner .h3-funding .section-title { color: #fff; }
+.h3--inner .h3-funding .hl { color: var(--sky); }
+.h3--inner .h3-funding .eyebrow { color: var(--sky-200); }
+.h3--inner .h3-funding .prose p, .h3--inner .h3-funding .prose li { color: rgba(255, 255, 255, .82); }
+.h3--inner .h3-funding .prose a { color: var(--heart-soft); }
+.h3--inner .h3-funding .info-card { box-shadow: 0 40px 70px -40px rgba(0, 0, 0, .5); }
+
+@media (max-width: 900px) {
+	.h3--inner .intro__content, .h3--inner .split__main, .h3--inner .split__side, .h3--inner .section-head { text-align: center; }
+	.h3--inner .intro__content .btn-row, .h3--inner .split .btn-row { justify-content: center; }
+	.h3--inner .intro__features li, .h3--inner .ticklist li, .h3--inner .prose ul { text-align: left; }
+}
