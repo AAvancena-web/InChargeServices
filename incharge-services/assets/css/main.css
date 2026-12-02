@@ -1013,3 +1013,15 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 .entry .builder-content.prose p span[style],
 .entry .builder-content.prose li span[style] { color: inherit !important; font-family: inherit !important; font-size: inherit !important; }
 .post-nav:not(:has(a)) { display: none; }
+
+/* Inner page banners: centred on mobile, like the homepage */
+@media (max-width: 900px) {
+	.page-hero__content, .page-hero:not(.page-hero--form) .page-hero__inner { text-align: center; }
+	.page-hero .eyebrow { justify-content: center; }
+	.page-hero__lead { margin-inline: auto; }
+	.page-hero__meta, .page-hero .h3-hero-ctas { justify-content: center; }
+	.page-hero .h3-trust { text-align: left; }
+}
+@media (max-width: 640px) {
+	.page-hero .h3-trust { width: fit-content; max-width: 100%; margin-inline: auto; }
+}
