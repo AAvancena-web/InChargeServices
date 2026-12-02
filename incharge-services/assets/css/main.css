@@ -860,3 +860,14 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 /* Footer: transparent NDIS badge, social icons under the contact details */
 .footer-badge, .footer-brand .footer-badge { padding: 0; border-radius: 0; background: none; height: 64px; }
 .footer-col--contact .social { margin-top: 22px; }
+/* Footer: logos beside the Acknowledgement of Country */
+.acknowledgement { align-items: center; gap: clamp(24px, 4vw, 56px); padding: 32px 0; }
+.acknowledgement__logos { flex: none; display: flex; align-items: center; gap: 20px; }
+.acknowledgement__logos .brand--footer img { width: 84px; height: 84px; }
+.acknowledgement__logos .footer-badge { height: 64px; margin: 0; }
+.acknowledgement__body { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding-left: clamp(24px, 4vw, 56px); border-left: 1px solid rgba(255, 255, 255, .12); }
+.acknowledgement__body p { max-width: none; }
+@media (max-width: 900px) {
+	.acknowledgement { flex-direction: column; align-items: flex-start; gap: 20px; }
+	.acknowledgement__body { padding-left: 0; border-left: 0; }
+}

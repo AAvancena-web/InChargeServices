@@ -29,11 +29,6 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 		</div>
 
 		<div class="footer-grid">
-			<div class="footer-brand">
-				<?php ics_logo( 'footer' ); ?>
-				<p>NDIS registered provider supporting participants and private clients across the Adelaide metropolitan area with personal care, community and domestic support.</p>
-				<img class="footer-badge" src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-26-300x201.png' ) ); ?>" alt="Registered NDIS provider" width="150" height="100" loading="lazy">
-			</div>
 			<div class="footer-col">
 				<h3 class="footer-title">Core Services</h3>
 				<?php ics_footer_menu( 'footer_core' ); ?>
@@ -66,8 +61,14 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 		</div>
 
 		<div class="acknowledgement">
-			<span class="acknowledgement__label"><?php ics_the_icon( 'leaf' ); ?>Acknowledgement of Country</span>
-			<p>We acknowledge the traditional owners of the land of the City of Adelaide, the Country of the Kaurna people of the Adelaide Plains, and pay our respect to Elders past, present and future. We recognise and respect their cultural heritage, beliefs and relationship with the land we inhabit, and acknowledge their continuing importance to the Kaurna people living today.</p>
+			<div class="acknowledgement__logos">
+				<?php ics_logo( 'footer' ); ?>
+				<img class="footer-badge" src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-26-300x201.png' ) ); ?>
+			</div>
+			<div class="acknowledgement__body">
+				<span class="acknowledgement__label"><?php ics_the_icon( 'leaf' ); ?>Acknowledgement of Country</span>
+				<p>We acknowledge the traditional owners of the land of the City of Adelaide, the Country of the Kaurna people of the Adelaide Plains, and pay our respect to Elders past, present and future. We recognise and respect their cultural heritage, beliefs and relationship with the land we inhabit, and acknowledge their continuing importance to the Kaurna people living today.</p>
+			</div>
 		</div>
 
 		<div class="footer-bottom">
