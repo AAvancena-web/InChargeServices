@@ -351,6 +351,22 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /* Steps fixes: numbers above the thread, heart visible */
 .h3-step.is-lit { transform: none; }
 .h3-steps__traveller svg { max-width: none; }
+
+/* Separate Getting started from FAQ */
+.h3-steps { background: radial-gradient(ellipse at 50% 0%, rgba(248, 217, 207, .55), transparent 60%), var(--cream); }
+.h3-steps + .h3-faq { padding-top: clamp(80px, 9vw, 136px); }
+.h3-step { background: #fff; box-shadow: 0 0 0 1px var(--cream-2), 0 24px 40px -34px rgba(31, 40, 51, .35); }
+.h3-step__n { box-shadow: 0 0 0 6px var(--cream); }
+.h3-step.is-lit { background: #fff; }
+.h3-step.is-lit .h3-step__n { box-shadow: 0 0 0 6px var(--cream), 0 0 0 10px var(--heart-soft); }
+
+/* Centre aligned cards */
+.h3-step, .h3-card, .h3-door { text-align: center; }
+.h3-step__n { left: 50%; margin-left: -26px; }
+.h3-card__heart { display: block; margin-inline: auto; }
+.h3-door { align-items: center; }
+.h3-door__go { justify-content: center; }
+@media (max-width: 900px) { .h3-steps__traveller svg { left: -15px; top: -46px; } }
 </style>
 </head>
 <body class="home wp-singular page-template-default page page-id-12 wp-embed-responsive wp-theme-incharge-services ics-site">
