@@ -118,11 +118,6 @@ function ics_mail_html( $kind, $fields, $form_data ) {
 
 	$page_title = isset( $_POST['page_title'] ) ? sanitize_text_field( wp_unslash( $_POST['page_title'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
 	$page_url   = isset( $_POST['page_url'] ) ? esc_url_raw( wp_unslash( $_POST['page_url'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification
-	$logo_id    = get_theme_mod( 'custom_logo' );
-	$logo       = $logo_id ? wp_get_attachment_image_url( $logo_id, 'medium' ) : '';
-	if ( ! $logo && function_exists( 'ics_img' ) ) {
-		$logo = ics_img( '2024/01/cropped-9dd0a556-091b-4f7e-8340-5796bead865b.png' );
-	}
 	$site = wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES );
 
 	// Field rows, with the referral form's section headings.
@@ -178,9 +173,6 @@ function ics_mail_html( $kind, $fields, $form_data ) {
 	<tr><td align="center" style="padding:32px 14px;">
 		<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px;background:#ffffff;border-radius:18px;overflow:hidden;border:1px solid <?php echo esc_attr( $line ); ?>;">
 			<tr><td style="height:5px;background:<?php echo esc_attr( $heart ); ?>;font-size:0;line-height:0;">&nbsp;</td></tr>
-			<tr><td align="center" style="padding:26px 32px 22px;">
-				<?php if ( $logo ) : ?><img src="<?php echo esc_url( $logo ); ?>" width="72" alt="<?php echo esc_attr( $site ); ?>" style="display:block;width:72px;height:auto;border:0;"><?php else : ?><span style="font-family:<?php echo esc_attr( $serif ); ?>;font-size:20px;color:<?php echo esc_attr( $ink ); ?>;"><?php echo esc_html( $site ); ?></span><?php endif; ?>
-			</td></tr>
 			<tr><td style="padding:34px 36px 30px;background:<?php echo esc_attr( $ink ); ?>;">
 				<div style="font-family:<?php echo esc_attr( $font ); ?>;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:<?php echo esc_attr( $sky ); ?>;margin:0 0 10px;">&#9829;&nbsp; <?php echo esc_html( $m['label'] ); ?></div>
 				<div style="font-family:<?php echo esc_attr( $serif ); ?>;font-size:28px;line-height:1.2;color:#ffffff;margin:0 0 12px;"><?php echo esc_html( $title ); ?></div>
