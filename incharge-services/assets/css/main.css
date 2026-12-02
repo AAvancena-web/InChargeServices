@@ -874,3 +874,12 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 /* NDIS logos: white tile matching the In Charge logo tile */
 .acknowledgement__logos .footer-badge { box-sizing: border-box; height: 84px; width: auto; padding: 10px 14px; border-radius: 18px; background: #fff; object-fit: contain; }
 @media (max-width: 640px) { .acknowledgement__logos .brand--footer img { width: 72px; height: 72px; } .acknowledgement__logos .footer-badge { height: 72px; } }
+/* Footer: logos under Core Services, centred acknowledgement, no separators */
+.footer-logos { display: flex; align-items: center; gap: 12px; margin-top: 28px; }
+.footer-logos .brand--footer img { width: 72px; height: 72px; padding: 6px; border-radius: 16px; }
+.footer-logos .footer-badge { box-sizing: border-box; height: 72px; width: auto; margin: 0; padding: 8px 12px; border-radius: 16px; background: #fff; object-fit: contain; }
+.acknowledgement { display: block; padding: 8px 0 28px; border-top: 0; text-align: center; }
+.acknowledgement__body { align-items: center; padding-left: 0; border-left: 0; }
+.acknowledgement__body p { max-width: 1100px; margin-inline: auto; }
+.footer-bottom { border-top: 0; padding-top: 8px; }
+.footer-grid { padding-bottom: clamp(32px, 3vw, 44px); }

@@ -32,6 +32,10 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 			<div class="footer-col">
 				<h3 class="footer-title">Core Services</h3>
 				<?php ics_footer_menu( 'footer_core' ); ?>
+				<div class="footer-logos">
+				<?php ics_logo( 'footer' ); ?>
+				<img class="footer-badge" src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-26-300x201.png' ) ); ?>
+			</div>
 			</div>
 			<div class="footer-col">
 				<h3 class="footer-title">Domestic Services</h3>
@@ -61,10 +65,6 @@ if ( apply_filters( 'ics_show_contact_band', (bool) ics_opt( 'show_contact' ) ) 
 		</div>
 
 		<div class="acknowledgement">
-			<div class="acknowledgement__logos">
-				<?php ics_logo( 'footer' ); ?>
-				<img class="footer-badge" src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-26-300x201.png' ) ); ?>
-			</div>
 			<div class="acknowledgement__body">
 				<span class="acknowledgement__label"><?php ics_the_icon( 'leaf' ); ?>Acknowledgement of Country</span>
 				<p>We acknowledge the traditional owners of the land of the City of Adelaide, the Country of the Kaurna people of the Adelaide Plains, and pay our respect to Elders past, present and future. We recognise and respect their cultural heritage, beliefs and relationship with the land we inhabit, and acknowledge their continuing importance to the Kaurna people living today.</p>
