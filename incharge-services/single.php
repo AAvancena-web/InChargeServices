@@ -24,14 +24,20 @@ while ( have_posts() ) :
 	}
 	$meta .= '<span>' . ics_icon( 'clock' ) . esc_html( max( 1, (int) ceil( str_word_count( wp_strip_all_tags( get_the_content() ) ) / 220 ) ) ) . ' min read</span>';
 
-	get_template_part(
-		'template-parts/page-hero',
-		null,
-		array(
-			'eyebrow' => 'Latest news',
-			'meta'    => $meta,
-		)
+	$news_id = (int) get_option( 'page_for_posts' );
+	$crumbs  = $news_id ? array( array( get_permalink( $news_id ), wp_strip_all_tags( get_the_title( $news_id ) ) ) ) : array();
+	$banner  = array(
+		'post_id'   => $news_id,
+		'eyebrow'   => __( 'Latest news', 'incharge' ),
+		'title'     => wp_strip_all_tags( get_the_title() ),
+		'lead'      => has_excerpt() ? get_the_excerpt() : '',
+		'crumbs'    => $crumbs,
+		'meta_html' => $meta,
 	);
+	if ( has_post_thumbnail() ) {
+		$banner['image'] = get_the_post_thumbnail_url( null, 'full' );
+	}
+	get_template_part( 'template-parts/h3/page-banner', null, $banner );
 	?>
 	<div class="section section--content">
 		<div class="container">

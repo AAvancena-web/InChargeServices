@@ -276,7 +276,7 @@ function ics_page( $section, $post_id = 0 ) {
 				'title'     => get_the_title( $post_id ),
 				'lead'      => has_excerpt( $post_id ) ? get_the_excerpt( $post_id ) : '',
 				'image'     => '2024/01/Untitled-design-82.png',
-				'show_form' => false,
+				'show_form' => true,
 				'preselect' => '',
 			);
 			$default  = array_merge( $base, (array) $default );
@@ -659,7 +659,7 @@ function ics_register_fields() {
 						ics_f( 'page_banner/title', __( 'Headline (H1)', 'incharge' ), 'text', array( 'wrapper' => array( 'width' => 60 ), 'instructions' => __( 'Defaults to the page title.', 'incharge' ) ) ),
 						ics_f( 'page_banner/lead', __( 'Paragraph', 'incharge' ), 'textarea', array( 'rows' => 3 ) ),
 						ics_fi( 'page_banner/image', __( 'Background photo', 'incharge' ) ),
-						ics_f( 'page_banner/show_form', __( 'Enquiry form in the banner', 'incharge' ), 'select', array_merge( $tri, array( 'wrapper' => array( 'width' => 50 ), 'instructions' => __( 'Shown by default on About, Services and service pages.', 'incharge' ) ) ) ),
+						ics_f( 'page_banner/show_form', __( 'Enquiry form in the banner', 'incharge' ), 'select', array_merge( $tri, array( 'wrapper' => array( 'width' => 50 ), 'instructions' => __( 'Shown by default on every inner page.', 'incharge' ) ) ) ),
 						ics_f( 'page_banner/preselect', __( 'Service pre-selected in the form', 'incharge' ), 'select', array( 'choices' => $services, 'allow_null' => 0, 'wrapper' => array( 'width' => 50 ) ) ),
 					)
 				),

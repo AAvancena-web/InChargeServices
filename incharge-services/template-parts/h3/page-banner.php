@@ -5,9 +5,19 @@
  * @package incharge
  */
 
-$d     = ics_page( 'banner' );
-$form  = ! empty( $d['show_form'] );
-$title = $d['title'] ? $d['title'] : get_the_title();
+$a       = isset( $args ) && is_array( $args ) ? $args : array();
+$page_id = isset( $a['post_id'] ) ? (int) $a['post_id'] : get_queried_object_id();
+$d       = ics_page( 'banner', $page_id );
+foreach ( array( 'eyebrow', 'title', 'lead', 'image' ) as $k ) {
+	if ( isset( $a[ $k ] ) ) {
+		$d[ $k ] = $a[ $k ];
+	}
+}
+$form    = ! empty( $d['show_form'] );
+$title   = $d['title'] ? $d['title'] : get_the_title( $page_id );
+$current = isset( $a['current'] ) ? $a['current'] : wp_strip_all_tags( $title );
+$crumbs  = isset( $a['crumbs'] ) ? (array) $a['crumbs'] : array();
+$source  = isset( $a['source'] ) ? $a['source'] : $current;
 $trust = array(
 	array( 'shield', __( 'Registered NDIS provider', 'incharge' ), __( 'Audited & compliant', 'incharge' ) ),
 	array( 'users', __( 'Matched support workers', 'incharge' ), __( 'Screened, trained, consistent', 'incharge' ) ),
@@ -27,13 +37,17 @@ $is_services = 'services' === ics_layout();
 			if ( 0 === strpos( ics_layout(), 'service:' ) ) {
 				$hub = ics_page_id_for_layout( 'services' );
 				printf( '<span class="sep" aria-hidden="true"></span><a href="%s">%s</a>', esc_url( $hub ? get_permalink( $hub ) : home_url( '/disability-support-services/' ) ), esc_html__( 'Services', 'incharge' ) );
+			} elseif ( $crumbs ) {
+				foreach ( $crumbs as $crumb ) {
+					printf( '<span class="sep" aria-hidden="true"></span><a href="%s">%s</a>', esc_url( $crumb[0] ), esc_html( $crumb[1] ) );
+				}
 			} elseif ( is_page() ) {
 				foreach ( array_reverse( get_post_ancestors( get_the_ID() ) ) as $ancestor ) {
 					printf( '<span class="sep" aria-hidden="true"></span><a href="%s">%s</a>', esc_url( get_permalink( $ancestor ) ), esc_html( get_the_title( $ancestor ) ) );
 				}
 			}
 			?>
-			<span class="sep" aria-hidden="true"></span><span aria-current="page"><?php echo esc_html( wp_strip_all_tags( get_the_title() ) ); ?></span>
+			<span class="sep" aria-hidden="true"></span><span aria-current="page"><?php echo esc_html( $current ); ?></span>
 		</nav>
 		<?php if ( $d['eyebrow'] ) : ?>
 			<span class="eyebrow eyebrow--light"><span class="eyebrow__mark" aria-hidden="true"></span><?php echo esc_html( $d['eyebrow'] ); ?></span>
@@ -42,7 +56,9 @@ $is_services = 'services' === ics_layout();
 		<?php if ( $d['lead'] ) : ?>
 			<div class="page-hero__lead"><?php echo wp_kses_post( wpautop( $d['lead'] ) ); ?></div>
 		<?php endif; ?>
-		<?php if ( ! $form && ! empty( $d['meta'] ) && is_array( $d['meta'] ) ) : ?>
+		<?php if ( ! empty( $a['meta_html'] ) ) : ?>
+			<div class="page-hero__meta"><?php echo $a['meta_html']; // phpcs:ignore WordPress.Security.EscapeOutput -- built from escaped parts. ?></div>
+		<?php elseif ( ! $form && ! empty( $d['meta'] ) && is_array( $d['meta'] ) ) : ?>
 			<div class="page-hero__meta">
 				<?php foreach ( $d['meta'] as $m ) : ?>
 					<span><?php if ( ! empty( $m['icon'] ) ) { ics_the_icon( $m['icon'] ); } ?><?php echo wp_kses_post( ics_links( $m['text'] ) ); ?></span>
@@ -79,7 +95,7 @@ $is_services = 'services' === ics_layout();
 					array(
 						'context' => 'hero',
 						'support' => $d['preselect'] ? $d['preselect'] : 'Personal Care',
-						'source'  => wp_strip_all_tags( get_the_title() ) . ' (' . __( 'banner', 'incharge' ) . ')',
+						'source'  => $source . ' (' . __( 'banner', 'incharge' ) . ')',
 					)
 				);
 				?>

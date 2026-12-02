@@ -7,32 +7,37 @@
 
 get_header();
 
-if ( is_home() && get_option( 'page_for_posts' ) ) {
-	$title = get_the_title( get_option( 'page_for_posts' ) );
-	$lead  = 'News, stories and helpful updates from the In Charge Services team.';
-} elseif ( is_search() ) {
+$news_id   = (int) get_option( 'page_for_posts' );
+$news_url  = $news_id ? get_permalink( $news_id ) : home_url( '/' );
+$news_name = $news_id ? wp_strip_all_tags( get_the_title( $news_id ) ) : __( 'Latest News', 'incharge' );
+$banner    = array(
+	'post_id' => $news_id,
+	'title'   => $news_name,
+	'lead'    => __( 'News, stories and helpful updates from the In Charge Services team.', 'incharge' ),
+);
+if ( is_search() ) {
 	/* translators: %s search query */
-	$title = sprintf( __( 'Results for "%s"', 'incharge' ), get_search_query() );
-	$lead  = '';
+	$banner['title']   = sprintf( __( 'Results for "%s"', 'incharge' ), get_search_query() );
+	$banner['lead']    = '';
+	$banner['crumbs']  = array( array( $news_url, $news_name ) );
+	$banner['current'] = __( 'Search', 'incharge' );
 } elseif ( is_archive() ) {
-	$title = get_the_archive_title();
-	$lead  = get_the_archive_description();
-} else {
-	$title = __( 'Latest News', 'incharge' );
-	$lead  = '';
+	$banner['title']   = wp_strip_all_tags( get_the_archive_title() );
+	$banner['lead']    = get_the_archive_description();
+	$banner['crumbs']  = array( array( $news_url, $news_name ) );
+	$banner['current'] = $banner['title'];
+} elseif ( $news_id && has_excerpt( $news_id ) ) {
+	$banner['lead'] = get_the_excerpt( $news_id );
 }
 
-get_template_part(
-	'template-parts/page-hero',
-	null,
-	array(
-		'title' => $title,
-		'lead'  => $lead,
-	)
-);
+get_template_part( 'template-parts/h3/page-banner', null, $banner );
 ?>
-<div class="section section--content">
+<section class="section section--content news-list" aria-labelledby="news-title">
 	<div class="container">
+		<header class="section-head" data-reveal>
+			<span class="eyebrow"><span class="eyebrow__mark" aria-hidden="true"></span><?php esc_html_e( 'From our community', 'incharge' ); ?></span>
+			<h2 id="news-title" class="section-title"><?php esc_html_e( 'Stories, News &', 'incharge' ); ?> <span class="hl"><?php esc_html_e( 'Helpful Updates.', 'incharge' ); ?></span></h2>
+		</header>
 		<?php if ( have_posts() ) : ?>
 			<div class="post-grid">
 				<?php
@@ -60,6 +65,6 @@ get_template_part(
 			</div>
 		<?php endif; ?>
 	</div>
-</div>
+</section>
 <?php
 get_footer();

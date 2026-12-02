@@ -774,7 +774,7 @@ The service is designed to support comfort, dignity, and independence, while fos
 					),
 				),
 				'image' => '2024/01/Untitled-design-81-1024x922.png',
-				'show_form' => false,
+				'show_form' => true,
 			),
 			'steps' => array(
 				'eyebrow' => 'Getting started',
@@ -823,7 +823,7 @@ The service is designed to support comfort, dignity, and independence, while fos
 					),
 				),
 				'image' => '2024/01/Untitled-design-77-1024x922.png',
-				'show_form' => false,
+				'show_form' => true,
 			),
 			'intro' => array(
 				'eyebrow' => 'Why work with us',
@@ -896,7 +896,7 @@ We match workers with participants thoughtfully, so you can build consistent, me
 					),
 				),
 				'image' => '2024/01/Untitled-design-76-1024x922.png',
-				'show_form' => false,
+				'show_form' => true,
 			),
 		),
 		'about' => array(
@@ -918,7 +918,7 @@ We match workers with participants thoughtfully, so you can build consistent, me
 				'lead' => 'News, stories and helpful updates from the In Charge Services team.',
 				'meta' => array(),
 				'image' => '2024/01/Untitled-design-82.png',
-				'show_form' => false,
+				'show_form' => true,
 			),
 		),
 	);
