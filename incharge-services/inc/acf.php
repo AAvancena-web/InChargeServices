@@ -132,7 +132,7 @@ function ics_group( $field, $default, $post_id = 0, $lists = array() ) {
 		if ( isset( $lists[ $k ] ) || preg_match( '/_\d+$/', $k ) ) {
 			continue;
 		}
-		if ( null === $v || '' === $v || ( is_array( $v ) && ! $v ) ) {
+		if ( null === $v || '' === $v || false === $v || ( is_array( $v ) && ! $v ) ) {
 			continue;
 		}
 		$out[ $k ] = $v;

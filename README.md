@@ -19,6 +19,9 @@ preview/                    Static HTML snapshots for quick review
 
 ## Install
 
+Version 2.0 (compassion design, ACF fields, Contact Form 7 forms): see `incharge-services/INSTALL.md`.
+
+
 1. Zip the `incharge-services` folder and upload it in **Appearance > Themes > Add New > Upload Theme**, then activate it.
 2. **Settings > Reading**: keep a static homepage. The theme's `front-page.php` renders the new homepage automatically.
 3. **Appearance > Menus**: assign your existing main menu to **Primary Menu**. If no menu is assigned, the theme shows the current site structure (Home, About Us, Services with all sub services, Referrals, Latest News, Careers, Contact Us). Footer columns can use their own menu locations or the built-in defaults.
