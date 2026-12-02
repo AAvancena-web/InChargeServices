@@ -19,9 +19,9 @@ if ( ics_show_get_in_touch() ) {
 				<h3 class="footer-title">Core Services</h3>
 				<?php ics_footer_menu( 'footer_core' ); ?>
 				<div class="footer-logos">
-				<?php ics_logo( 'footer' ); ?>
-				<img class="footer-badge" src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-26-300x201.png' ) ); ?>
-			</div>
+					<?php ics_logo( 'footer' ); ?>
+					<img class="footer-badge" src="<?php echo esc_url( ics_img( '2024/01/Untitled-design-26-300x201.png' ) ); ?>" alt="<?php esc_attr_e( 'Registered NDIS provider', 'incharge' ); ?>" width="150" height="100" loading="lazy">
+				</div>
 			</div>
 			<div class="footer-col">
 				<h3 class="footer-title">Domestic Services</h3>
