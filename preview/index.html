@@ -367,6 +367,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 .h3-door { align-items: center; }
 .h3-door__go { justify-content: center; }
 @media (max-width: 900px) { .h3-steps__traveller svg { left: -15px; top: -46px; } }
+
+/* Doors: CTA as a real button */
+.h3-door__go { min-height: 50px; margin-top: 8px; padding: 12px 24px; border-radius: 12px; background: var(--ink); color: #fff; font-size: 15px; transition: background .3s, color .3s, transform .3s var(--ease); }
+.h3-door:hover .h3-door__go, .h3-door:focus-visible .h3-door__go { background: var(--heart); color: #fff; transform: translateY(-2px); }
 </style>
 </head>
 <body class="home wp-singular page-template-default page page-id-12 wp-embed-responsive wp-theme-incharge-services ics-site">
