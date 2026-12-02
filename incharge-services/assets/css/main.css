@@ -883,3 +883,4 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 .acknowledgement__body p { max-width: 1100px; margin-inline: auto; }
 .footer-bottom { border-top: 0; padding-top: 8px; }
 .footer-grid { padding-bottom: clamp(32px, 3vw, 44px); }
+.footer-bottom { border-top: 1px solid rgba(255, 255, 255, .12); padding-top: 20px; }
