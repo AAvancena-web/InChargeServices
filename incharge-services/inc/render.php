@@ -44,9 +44,7 @@ function ics_render_page() {
 
 	if ( 'default' === $layout ) {
 		if ( ics_is_elementor_page() ) {
-			echo '<div class="builder-content">';
-			the_content();
-			echo '</div>';
+			ics_render_landing();
 			return;
 		}
 		get_template_part( 'template-parts/h3/page-banner' );
@@ -148,7 +146,7 @@ function ics_show_get_in_touch() {
 	$show = true;
 	if ( is_page() && ! is_front_page() ) {
 		if ( 'default' === ics_layout() && ics_is_elementor_page() ) {
-			$show = false;
+			$show = true;
 		} else {
 			$opts = ics_page( 'options' );
 			$show = ! empty( $opts['show_get_in_touch'] );
