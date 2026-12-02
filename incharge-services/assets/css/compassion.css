@@ -550,3 +550,7 @@
 	.h3--inner .intro__content .btn-row, .h3--inner .split .btn-row { justify-content: center; }
 	.h3--inner .intro__features li, .h3--inner .ticklist li, .h3--inner .prose ul { text-align: left; }
 }
+.h3--inner .card-grid .group-card__list a { text-align: left; }
+.h3--inner .info-card--dark .group-card__list a { background: rgba(255, 255, 255, .09); }
+.h3--inner .info-card--dark .group-card__list a:hover { background: rgba(255, 255, 255, .16); }
+.h3--inner .info-card--dark .group-card__list a > .icon { color: var(--sky); }
