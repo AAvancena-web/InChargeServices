@@ -884,3 +884,11 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 .footer-bottom { border-top: 0; padding-top: 8px; }
 .footer-grid { padding-bottom: clamp(32px, 3vw, 44px); }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, .12); padding-top: 20px; }
+/* Footer on phones: centred, and clear of the floating Call Now button */
+@media (max-width: 640px) {
+	.footer-grid { text-align: center; }
+	.footer-title { justify-content: center; }
+	.footer-logos, .footer-col--contact .social { justify-content: center; }
+	.footer-contact li { justify-content: center; text-align: left; }
+	.footer-bottom { padding-bottom: 104px; }
+}
