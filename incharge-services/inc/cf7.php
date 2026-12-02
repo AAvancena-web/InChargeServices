@@ -210,6 +210,10 @@ function ics_form( $kind = 'enquiry', $args = array() ) {
 		return;
 	}
 
+	if ( function_exists( 'ics_wpf_render' ) && ics_wpf_render( $kind, $args ) ) {
+		return;
+	}
+
 	$id = ics_cf7_active() ? ics_cf7_form_id( $kind ) : 0;
 	if ( $id ) {
 		$shortcode = sprintf(

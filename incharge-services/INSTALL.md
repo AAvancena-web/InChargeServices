@@ -2,16 +2,17 @@
 
 ## Before you start
 1. Take a full backup (UpdraftPlus: database, plugins, themes, uploads).
-2. Install and activate **Contact Form 7** (Plugins > Add New).
+2. Keep **WPForms Lite** active (the forms use it). Contact Form 7 also works if WPForms is not installed.
 3. Keep **Advanced Custom Fields** active (free ACF or ACF Pro both work).
 
 ## Install
 1. Appearance > Themes > Add New > Upload Theme, choose `incharge-services-2.0.0.zip`, Install.
 2. Use **Live Preview** first to check the homepage and a few pages, then **Activate**.
 3. Visit the dashboard once as an administrator. The theme creates three forms in
-   Contact > Contact Forms: *In Charge: Enquiry*, *In Charge: Referral* and
+   WPForms > All Forms: *In Charge: Enquiry*, *In Charge: Referral* and
    *In Charge: Careers application*. They email the address set in
-   Appearance > Customise > In Charge Services.
+   Appearance > Customise > In Charge Services. Field CSS classes (ics-half,
+   ics-chips, ics-ico--*, ics-group--*) control the layout, so keep them when editing.
 4. If Elementor Pro Theme Builder has header or footer templates, set their display
    conditions to none so the theme's header and footer show.
 
@@ -47,5 +48,5 @@ Appearance > Customise > In Charge Services.
 
 ## Rolling back
 Activate the previous theme (In Charge Services, Astra Child). Nothing in the database
-is changed by this theme apart from the three new Contact Form 7 forms and any ACF
+is changed by this theme apart from the three new WPForms forms and any ACF
 values you enter.

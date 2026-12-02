@@ -895,3 +895,99 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 /* Footer contrast */
 .acknowledgement__label .icon { color: var(--sky-200); }
 .footer-bottom { color: rgba(255, 255, 255, .72); }
+
+/* ==========================================================================
+   WPForms: match the theme's form design
+   ========================================================================== */
+.ics-wpf div.wpforms-container-full { margin: 0 !important; padding: 0; background: none; box-shadow: none; }
+.ics-wpf div.wpforms-container-full .wpforms-form { margin: 0; padding: 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-field-container { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-field { grid-column: 1 / -1; margin: 0; padding: 0; min-width: 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-field.ics-half { grid-column: auto; }
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-field fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-field-label,
+.ics-wpf div.wpforms-container-full .wpforms-form legend.wpforms-field-label { display: block; margin: 0 0 6px; padding: 0; font-family: inherit; font-size: 13px; font-weight: 700; line-height: 1.4; color: var(--ink); }
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-required-label { color: var(--heart-ink, #b84a35); font-weight: 700; }
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-field-description { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
+
+/* Text inputs */
+.ics-wpf div.wpforms-container-full .wpforms-form input[type="text"],
+.ics-wpf div.wpforms-container-full .wpforms-form input[type="email"],
+.ics-wpf div.wpforms-container-full .wpforms-form input[type="tel"],
+.ics-wpf div.wpforms-container-full .wpforms-form textarea,
+.ics-wpf div.wpforms-container-full .wpforms-form select { display: block; width: 100%; max-width: 100%; height: auto; min-height: 50px; padding: 13px 16px; border: 1px solid transparent; border-radius: 12px; background-color: var(--mist); color: var(--ink); font-family: inherit; font-size: 15px; line-height: 1.4; box-shadow: none; transition: border-color .2s, background-color .2s, box-shadow .2s; }
+.ics-wpf div.wpforms-container-full .wpforms-form textarea { min-height: 84px; resize: vertical; }
+.ics-wpf div.wpforms-container-full .wpforms-form textarea.wpforms-field-medium { min-height: 120px; }
+.ics-wpf div.wpforms-container-full .wpforms-form input::placeholder,
+.ics-wpf div.wpforms-container-full .wpforms-form textarea::placeholder { color: var(--muted); opacity: 1; }
+.ics-wpf div.wpforms-container-full .wpforms-form input:focus,
+.ics-wpf div.wpforms-container-full .wpforms-form textarea:focus { outline: 0; border-color: var(--sky); background-color: #fff; box-shadow: 0 0 0 4px var(--sky-100); }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-ico input { padding-left: 44px; background-repeat: no-repeat; background-position: 15px center; background-size: 18px 18px; }
+.ics-wpf .ics-ico--user input { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236a7585' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M4 21a8 8 0 0 1 16 0'/%3E%3C/svg%3E"); }
+.ics-wpf .ics-ico--phone input { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236a7585' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z'/%3E%3C/svg%3E"); }
+.ics-wpf .ics-ico--mail input { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236a7585' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3Cpath d='m22 7-10 6L2 7'/%3E%3C/svg%3E"); }
+.ics-wpf .ics-ico--pin input { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236a7585' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z'/%3E%3Ccircle cx='12' cy='10' r='3'/%3E%3C/svg%3E"); }
+
+/* Chips (radio and checkbox lists) */
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; padding: 0; list-style: none; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li { position: relative; display: block; width: auto; margin: 0 !important; padding: 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li input { position: absolute; top: 0; left: 0; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li input::before,
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li input::after { display: none; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li label.wpforms-field-label-inline { display: inline-block; margin: 0; padding: 7px 13px; border-radius: 999px; background: var(--mist); box-shadow: inset 0 0 0 1px var(--line); font-family: inherit; font-size: 13px; font-weight: 600; line-height: 1.3; color: var(--slate); cursor: pointer; transition: background-color .2s, color .2s, box-shadow .2s; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li label.wpforms-field-label-inline:hover { box-shadow: inset 0 0 0 1px var(--sky); color: var(--ink); }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li input:checked + label.wpforms-field-label-inline { background: var(--ink); color: #fff; box-shadow: none; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li input:focus-visible + label.wpforms-field-label-inline { outline: 3px solid var(--sky); outline-offset: 2px; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips legend.wpforms-field-label { margin-bottom: 10px; }
+
+/* Consent checkbox */
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-consent ul { margin: 0; padding: 0; list-style: none; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-consent ul li { display: flex; gap: 10px; align-items: flex-start; margin: 0; padding: 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-consent ul li input { flex: 0 0 18px; width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--ink); }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-consent ul li label { margin: 0; font-size: 14px; font-weight: 400; line-height: 1.5; color: var(--slate); }
+
+/* Referral group titles */
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group { margin-top: 18px; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group-pad { margin-top: 18px; padding-top: 40px; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group::before { display: flex; align-items: center; height: 26px; margin: 0 0 14px; padding-left: 36px; background: linear-gradient(var(--ink), var(--ink)) 0 0 / 26px 26px no-repeat; border-radius: 8px 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group::after { position: absolute; top: 0; left: 0; display: grid; place-items: center; width: 26px; height: 26px; color: #fff; font-size: 13px; font-weight: 800; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group { position: relative; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group--client { margin-top: 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group--client + .ics-group-pad { margin-top: 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group--client::before { content: "Client details"; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group--client::after { content: "1"; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group--support::before { content: "Support required"; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group--support::after { content: "2"; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group--referrer::before { content: "Referrer details"; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-group--referrer::after { content: "3"; }
+
+/* Submit, errors, confirmation */
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-submit-container { margin: 14px 0 0; padding: 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form button.wpforms-submit[type="submit"] { display: flex; align-items: center; justify-content: center; width: 100%; height: auto; min-height: 58px; padding: 14px 24px; border: 0; border-radius: 12px; background: var(--sky); color: var(--ink); font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.2; box-shadow: none; cursor: pointer; transition: background-color .25s, transform .25s; }
+.ics-wpf div.wpforms-container-full .wpforms-form button.wpforms-submit[type="submit"]:focus,
+.ics-wpf div.wpforms-container-full .wpforms-form button.wpforms-submit[type="submit"]:active { background: var(--sky); color: var(--ink); box-shadow: none; }
+.ics-wpf div.wpforms-container-full .wpforms-form button.wpforms-submit[type="submit"]:hover { background: var(--sky-hover); color: var(--ink); transform: translateY(-1px); }
+.ics-wpf div.wpforms-container-full .wpforms-form button.wpforms-submit[type="submit"]::after { display: none; }
+.ics-wpf div.wpforms-container-full .wpforms-form button.wpforms-submit[type="submit"]:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-submit-spinner { display: block; margin: 10px auto 0; }
+.ics-wpf div.wpforms-container-full .wpforms-form em.wpforms-error,
+.ics-wpf div.wpforms-container-full .wpforms-form label.wpforms-error { display: block; margin-top: 4px; padding: 0; font-size: 12.5px; font-weight: 600; color: var(--heart-ink, #b84a35); }
+.ics-wpf div.wpforms-container-full .wpforms-form input.wpforms-error,
+.ics-wpf div.wpforms-container-full .wpforms-form textarea.wpforms-error { border-color: var(--heart-ink, #b84a35); }
+.ics-wpf .wpforms-confirmation-container-full { margin: 0; padding: 18px 20px; border: 1px solid var(--live, #2f9e6b); border-radius: 14px; background: #eaf7f1; color: #1d5b40; font-size: 15px; }
+.ics-wpf .wpforms-confirmation-container-full p { margin: 0; }
+.ics-wpf .form-note { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 10px 0 0; font-size: 13.5px; color: var(--muted); }
+.ics-wpf .form-note a { color: var(--ink); font-weight: 800; }
+.ics-wpf .form-hint { margin: 12px 0 0; font-size: 13.5px; color: var(--muted); }
+.ics-wpf .form-hint a { color: var(--sky-deep); font-weight: 700; }
+
+/* Compact version in the banner and Get in Touch cards */
+.form-card--h3hero .ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li label.wpforms-field-label-inline,
+.h3-final .ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul li label.wpforms-field-label-inline { padding: 6px 12px; }
+.form-card--h3hero .ics-wpf div.wpforms-container-full .wpforms-form .ics-chips legend.wpforms-field-label,
+.h3-final .ics-wpf div.wpforms-container-full .wpforms-form .ics-chips legend.wpforms-field-label { margin-bottom: 8px; }
+
+@media (max-width: 640px) {
+	.ics-wpf div.wpforms-container-full .wpforms-form .wpforms-field-container { grid-template-columns: 1fr; }
+	.ics-wpf div.wpforms-container-full .wpforms-form .ics-group-pad { margin-top: 0; padding-top: 0; }
+}
