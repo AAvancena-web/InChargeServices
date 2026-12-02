@@ -39,7 +39,7 @@ while ( have_posts() ) :
 				<?php if ( has_post_thumbnail() && ! $builder ) : ?>
 					<figure class="entry__media"><?php the_post_thumbnail( 'large' ); ?></figure>
 				<?php endif; ?>
-				<div class="<?php echo $builder ? 'builder-content' : 'prose'; ?>">
+				<div class="<?php echo $builder ? 'builder-content prose' : 'prose'; ?>">
 					<?php the_content(); ?>
 				</div>
 				<?php
@@ -61,11 +61,6 @@ while ( have_posts() ) :
 					?>
 				</nav>
 			</article>
-			<?php
-			if ( comments_open() || get_comments_number() ) {
-				comments_template();
-			}
-			?>
 		</div>
 	</div>
 	<?php
