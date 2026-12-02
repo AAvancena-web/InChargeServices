@@ -47,7 +47,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </style>
 
 <link rel='stylesheet' id='ics-fonts-css' href='https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&#038;family=Caveat:wght@500;700&#038;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&#038;display=swap' media='all' />
-<link rel='stylesheet' id='ics-main-css' href='../incharge-services/assets/css/main.css?ver=1.4.6' media='all' />
+<link rel='stylesheet' id='ics-main-css' href='../incharge-services/assets/css/main.css?ver=1.4.7' media='all' />
 <meta name="generator" content="WordPress 7.3-alpha-65840" />
 <style id="home3-css">
 /* Home 3: compassion concept. Scoped to .h3 */
@@ -423,6 +423,25 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 	.h3-scroll { display: none; }
 }
 @media (max-width: 900px) { .h3-final .h3-tiles { text-align: left; } .h3-badge { text-align: left; } }
+
+/* ==========================================================================
+   Colour contrast (WCAG AA)
+   --heart stays for decoration and dark backgrounds; --heart-ink is the
+   deeper coral used for text, icons and fills on light backgrounds.
+   ========================================================================== */
+.h3 { --heart-ink: #b84a35; }
+.h3 .h3-script, .h3-moment__n, .h3-step__note, .h3-words .w.is-key.is-lit, .h3-card__heart, .h3-callcard__ico, .h3-badge + .h3-hero__title .h3-underline { color: var(--heart-ink); }
+.h3-final .h3-script { color: var(--heart-soft); }
+.h3-underline { color: var(--sky-deep); }
+.h3-ctas .btn .icon { color: inherit; }
+.h3-ctas .btn--dark .icon[viewBox="0 0 24 22"], .h3-hero__ctas .btn--dark .icon[viewBox="0 0 24 22"] { color: #f08f7c; }
+.h3 .h3-btn-soft .icon { color: var(--sky-deep); }
+.h3-door:hover .h3-door__go, .h3-door:focus-visible .h3-door__go { background: var(--heart-ink); }
+.h3-step.is-lit .h3-step__n { background: var(--heart-ink); }
+.h3-q[open] summary .icon { background: var(--heart-ink); }
+.h3-scroll { color: var(--slate); }
+.h3-callcard div span { color: var(--slate); }
+.h3-story__dots i.is-on { background: var(--heart-ink); }
 </style>
 </head>
 <body class="home wp-singular page-template-default page page-id-12 wp-embed-responsive wp-theme-incharge-services ics-site">

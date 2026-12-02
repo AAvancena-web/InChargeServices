@@ -892,3 +892,6 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 	.footer-contact li { justify-content: center; text-align: left; }
 	.footer-bottom { padding-bottom: 104px; }
 }
+/* Footer contrast */
+.acknowledgement__label .icon { color: var(--sky-200); }
+.footer-bottom { color: rgba(255, 255, 255, .72); }
