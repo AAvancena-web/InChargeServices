@@ -139,7 +139,7 @@ function ics_home_content() {
 			'script' => 'Ask us, it\'s free.',
 			'button_label' => 'Contact Us',
 			'pricing_label' => 'NDIS Pricing',
-			'pricing_url' => 'https://www.ndis.gov.au/providers/pricing-arrangements',
+			'pricing_url' => 'https://www.ndis.gov.au/providers/pricing-and-payments/pricing/pricing-arrangements',
 		),
 		'steps' => array(
 			'eyebrow' => 'Getting started',

@@ -62,7 +62,7 @@ At In Charge Services, Personal Care transcends ordinary chores; it’s about fo
 				'buttons' => array(
 					array(
 						'style' => 'dark',
-						'url' => 'referrals.html',
+						'url' => '/referrals/',
 						'label' => 'Make a Referral',
 					),
 					array(
@@ -140,7 +140,7 @@ We understand that everyone’s social needs and preferences are unique. Therefo
 				'buttons' => array(
 					array(
 						'style' => 'dark',
-						'url' => 'referrals.html',
+						'url' => '/referrals/',
 						'label' => 'Make a Referral',
 					),
 					array(
@@ -218,7 +218,7 @@ But we also understand that everyone’s needs and abilities are different. That
 				'buttons' => array(
 					array(
 						'style' => 'dark',
-						'url' => 'referrals.html',
+						'url' => '/referrals/',
 						'label' => 'Make a Referral',
 					),
 					array(
@@ -296,7 +296,7 @@ Our office is on Pirie Street in the city, and our support workers travel across
 				'buttons' => array(
 					array(
 						'style' => 'dark',
-						'url' => 'referrals.html',
+						'url' => '/referrals/',
 						'label' => 'Make a Referral',
 					),
 					array(
@@ -415,7 +415,7 @@ Moreover, we understand that every individual has unique requirements and aspira
 				'buttons' => array(
 					array(
 						'style' => 'dark',
-						'url' => 'referrals.html',
+						'url' => '/referrals/',
 						'label' => 'Make a Referral',
 					),
 					array(
@@ -493,7 +493,7 @@ Our Maintenance Services encompass a wide range of tasks, from minor repairs to 
 				'buttons' => array(
 					array(
 						'style' => 'dark',
-						'url' => 'referrals.html',
+						'url' => '/referrals/',
 						'label' => 'Make a Referral',
 					),
 					array(
@@ -571,7 +571,7 @@ Moreover, we understand that everyone’s needs and preferences are different. T
 				'buttons' => array(
 					array(
 						'style' => 'dark',
-						'url' => 'referrals.html',
+						'url' => '/referrals/',
 						'label' => 'Make a Referral',
 					),
 					array(
@@ -649,7 +649,7 @@ The service is designed to support comfort, dignity, and independence, while fos
 				'buttons' => array(
 					array(
 						'style' => 'dark',
-						'url' => 'referrals.html',
+						'url' => '/referrals/',
 						'label' => 'Make a Referral',
 					),
 					array(

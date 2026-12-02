@@ -112,3 +112,27 @@ function ics_footer_menu( $location ) {
 	}
 	echo '</ul>';
 }
+
+/**
+ * Menu group headings saved as "#" links (Core Support, Domestic Support)
+ * point to the matching group on the Services page instead of nowhere.
+ *
+ * @param array   $atts Link attributes.
+ * @param WP_Post $item Menu item.
+ * @return array
+ */
+function ics_menu_group_links( $atts, $item ) {
+	if ( ! isset( $atts['href'] ) || '#' !== trim( $atts['href'] ) ) {
+		return $atts;
+	}
+	$hub  = function_exists( 'ics_page_id_for_layout' ) ? ics_page_id_for_layout( 'services' ) : 0;
+	$base = $hub ? get_permalink( $hub ) : home_url( '/disability-support-services/' );
+	$slug = sanitize_title( $item->title );
+	$map  = array(
+		'core-support'     => 'core-support',
+		'domestic-support' => 'domestic-support',
+	);
+	$atts['href'] = $base . ( isset( $map[ $slug ] ) ? '#' . $map[ $slug ] : '' );
+	return $atts;
+}
+add_filter( 'nav_menu_link_attributes', 'ics_menu_group_links', 10, 2 );
