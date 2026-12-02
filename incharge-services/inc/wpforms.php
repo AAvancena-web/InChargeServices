@@ -117,7 +117,7 @@ function ics_wpf_definitions() {
 				8  => ics_wpf_field( 'checkbox', 'Core services', array( 'choices' => array( 'Personal Care', 'In Home Support', 'Community Access and Special Support' ), 'css' => 'ics-chips ics-group ics-group--support' ) ),
 				9  => ics_wpf_field( 'checkbox', 'Domestic services', array( 'choices' => array( 'Cleaning', 'Gardening', 'Maintenance', 'Decluttering' ), 'css' => 'ics-chips' ) ),
 				10 => ics_wpf_field( 'checkbox', 'Other assessment', array( 'choices' => array( 'Continence Assessment' ), 'css' => 'ics-chips' ) ),
-				11 => ics_wpf_field( 'text', 'Days, times and number of hours support is required', array( 'placeholder' => 'Days, times and number of hours support is required', 'hide_label' => true ) ),
+				11 => ics_wpf_field( 'text', 'Days, times and number of hours support is required', array( 'placeholder' => 'Days, times & hours needed', 'hide_label' => true ) ),
 				12 => ics_wpf_field( 'radio', 'Mobility support required?', array( 'choices' => $yn, 'css' => 'ics-chips ics-half' ) ),
 				13 => ics_wpf_field( 'radio', 'Personal care required?', array( 'choices' => $yn, 'css' => 'ics-chips ics-half' ) ),
 				14 => ics_wpf_field( 'radio', 'Medication support needs?', array( 'choices' => $yn, 'css' => 'ics-chips ics-half' ) ),
@@ -246,7 +246,7 @@ add_action( 'admin_init', 'ics_wpf_install' );
  * hidden labels and icon classes), keeping any other edits made in WPForms.
  */
 function ics_wpf_upgrade() {
-	$rev = 2;
+	$rev = 4;
 	if ( ! ics_wpf_active() || ! current_user_can( 'manage_options' ) || (int) get_option( 'ics_wpf_rev' ) >= $rev ) {
 		return;
 	}

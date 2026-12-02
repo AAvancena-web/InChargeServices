@@ -1025,3 +1025,7 @@ body.ics-site .elementor-button:hover { transform: translateY(-2px); box-shadow:
 @media (max-width: 640px) {
 	.page-hero .h3-trust { width: fit-content; max-width: 100%; margin-inline: auto; }
 }
+
+/* Forms stay left-aligned inside centred mobile sections */
+.ics-wpf div.wpforms-container-full .wpforms-form { text-align: left; }
+.ics-wpf div.wpforms-container-full .wpforms-form .ics-chips ul { width: 100%; margin: 0 0 6px !important; justify-content: flex-start; }
