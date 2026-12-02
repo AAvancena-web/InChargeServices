@@ -615,3 +615,20 @@
 
 /* Banner paragraph: full width on large screens */
 @media (min-width: 1141px) { .h3-hero__lead { max-width: none; } }
+
+/* Service panels on tablets and phones: swipeable cards (photo on top, text below) */
+@media (max-width: 1140px) {
+	.h3 .h3-services .h3-panels { flex-direction: row; height: auto; gap: 14px; padding: 0 var(--gutter) 28px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+	.h3 .h3-services .h3-panels::-webkit-scrollbar { display: none; }
+	.h3 .h3-services .h3-panel, .h3 .h3-services .h3-panels:hover .h3-panel, .h3 .h3-services .h3-panels .h3-panel:hover { flex: 0 0 44%; height: auto; display: flex; flex-direction: column; scroll-snap-align: start; border-radius: 24px; background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .1); }
+	.h3 .h3-services .h3-panel::after { display: none; }
+	.h3 .h3-services .h3-panel img, .h3 .h3-services .h3-panel:hover img { position: static; width: 100%; height: auto; aspect-ratio: 4 / 3; transform: none; border-radius: 24px 24px 0 0; }
+	.h3 .h3-services .h3-panel__inner { position: static; flex: 1; align-items: flex-start; text-align: left; padding: 20px 20px 22px; }
+	.h3 .h3-services .h3-panel__num { display: inline-grid; place-items: center; min-width: 34px; height: 26px; padding: 0 8px; margin-bottom: 10px; border-radius: 999px; background: var(--sky); color: var(--ink); font-size: 12px; }
+	.h3 .h3-services .h3-panel h3 { font-size: 1.3rem; }
+	.h3 .h3-services .h3-panel__desc, .h3 .h3-services .h3-panel:hover .h3-panel__desc { max-height: none; opacity: 1; margin: 8px 0 0; font-size: 14.5px; }
+	.h3 .h3-services .h3-panel__go, .h3 .h3-services .h3-panel:hover .h3-panel__go { max-height: none; opacity: 1; margin-top: auto; padding-top: 16px; }
+}
+@media (max-width: 640px) {
+	.h3 .h3-services .h3-panel, .h3 .h3-services .h3-panels:hover .h3-panel, .h3 .h3-services .h3-panels .h3-panel:hover { flex-basis: 82%; }
+}
